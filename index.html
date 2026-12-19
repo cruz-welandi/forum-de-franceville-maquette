@@ -1497,10 +1497,20 @@ $$('[data-pick]').forEach(b=>b.addEventListener('click',()=>showPanel(b.dataset.
     master={out,inp,dry};
   }
   const setUI=()=>{btn.setAttribute('aria-pressed',on);btn.setAttribute('aria-label',on?(lang==='en'?'Turn music off':'Couper la musique'):(lang==='en'?'Turn music on':'Activer la musique'))};
+  function unlock(){const b=ctx.createBuffer(1,1,22050),src=ctx.createBufferSource();src.buffer=b;src.connect(ctx.destination);src.start(0)}
+  // Ne passe sur ON que si le son tourne vraiment
   function play(){
-    if(!ctx)build();ctx.resume();on=true;
-    if(!timer){next=ctx.currentTime+.1;timer=setInterval(tick,60);tick()}
-    master.out.gain.cancelScheduledValues(ctx.currentTime);master.out.gain.setTargetAtTime(.55,ctx.currentTime,.8);setUI();
+    if(!ctx)build();
+    try{unlock()}catch(e){}
+    const go=()=>{
+      if(ctx.state!=='running')return false;
+      on=true;
+      if(!timer){next=ctx.currentTime+.1;timer=setInterval(tick,60);tick()}
+      master.out.gain.cancelScheduledValues(ctx.currentTime);master.out.gain.setTargetAtTime(.55,ctx.currentTime,.8);setUI();return true;
+    };
+    const r=ctx.resume();
+    if(go())return Promise.resolve(true);
+    return (r&&r.then?r:Promise.resolve()).then(go,()=>false);
   }
   function stop(){
     on=false;setUI();if(!ctx)return;
@@ -1509,8 +1519,15 @@ $$('[data-pick]').forEach(b=>b.addEventListener('click',()=>showPanel(b.dataset.
   }
   btn.addEventListener('click',e=>{e.stopPropagation();if(on){userOff=true;stop()}else{userOff=false;play()}try{localStorage.setItem('ff-music',userOff?'off':'on')}catch(e){}});
   // Les navigateurs interdisent le son avant une première action : la musique démarre au premier clic ou toucher.
-  const first=e=>{if(e.target.closest&&e.target.closest('#snd'))return;['pointerdown','keydown'].forEach(t=>removeEventListener(t,first,true));if(!userOff&&!matchMedia('(prefers-reduced-motion: reduce)').matches)play()};
-  ['pointerdown','keydown'].forEach(t=>addEventListener(t,first,true));
+  // Événements qui comptent comme une vraie action pour les navigateurs (le simple appui ne suffit pas sur mobile)
+  const EV=['click','touchend','keydown'];
+  const first=e=>{
+    if(e.target.closest&&e.target.closest('#snd'))return;
+    if(userOff||on){EV.forEach(t=>removeEventListener(t,first,true));return}
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    play().then(ok=>{if(ok)EV.forEach(t=>removeEventListener(t,first,true))});
+  };
+  EV.forEach(t=>addEventListener(t,first,true));
   document.addEventListener('visibilitychange',()=>{if(!ctx)return;if(document.hidden)ctx.suspend();else if(on)ctx.resume()});
   window.__music={play,stop,isOn:()=>on};
   setUI();
