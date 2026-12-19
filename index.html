@@ -1491,7 +1491,7 @@ const FRM={
   etais:{sq:$('#fr-etais-sq'),vt:$('#fr-etais-vt'),win:{sq:[112,270,856,550],vt:[112,318,856,1197]}}
 };
 const demo=$('#fr-demo');
-let photo=null,zoom=1,ox=0,oy=0,vertical=false,model='serai';
+let photo=null,zoom=1,ox=0,oy=0,vertical=false,model='serai',autoPos=true;
 function rr(x,y,w,h,r){cx.beginPath();cx.moveTo(x+r,y);cx.arcTo(x+w,y,x+w,y+h,r);cx.arcTo(x+w,y+h,x,y+h,r);cx.arcTo(x,y+h,x,y,r);cx.arcTo(x,y,x+w,y,r);cx.closePath()}
 function drawFrame(){
   const W=1080,H=vertical?1920:1080;
@@ -1506,8 +1506,9 @@ function drawFrame(){
     const s=Math.max(w0/src.width,h0/src.height)*z;
     const w=src.width*s,h=src.height*s;
     const maxX=(w-w0)/2,maxY=(h-h0)/2;
+    if(photo&&autoPos){ox=0;oy=maxY*.55;autoPos=false}
     if(photo){ox=Math.max(-maxX,Math.min(maxX,ox));oy=Math.max(-maxY,Math.min(maxY,oy))}
-    const dx=photo?ox:0,dy=photo?oy:(vertical?0:Math.min(maxY,h0*.12));
+    const dx=photo?ox:0,dy=photo?oy:maxY*(vertical?.35:.82);
     cx.save();cx.beginPath();cx.rect(x0,y0,w0,h0);cx.clip();
     cx.drawImage(src,x0+(w0-w)/2+dx,y0+(h0-h)/2+dy,w,h);cx.restore();
   }
@@ -1528,13 +1529,13 @@ const syncBtns=()=>{['#dl','#share'].forEach(s=>$(s).disabled=!photo);$('#fmsg')
 const setModel=m=>{model=m;$('#mdl-serai').setAttribute('aria-pressed',m==='serai');$('#mdl-etais').setAttribute('aria-pressed',m==='etais');syncBtns();drawFrame()};
 $('#mdl-serai').addEventListener('click',()=>setModel('serai'));
 $('#mdl-etais').addEventListener('click',()=>setModel('etais'));
-const setFmt=v=>{vertical=v;$('#fmt-sq').setAttribute('aria-pressed',!v);$('#fmt-vt').setAttribute('aria-pressed',v);ox=oy=0;drawFrame()};
+const setFmt=v=>{vertical=v;$('#fmt-sq').setAttribute('aria-pressed',!v);$('#fmt-vt').setAttribute('aria-pressed',v);autoPos=true;drawFrame()};
 $('#fmt-sq').addEventListener('click',()=>setFmt(false));
 $('#fmt-vt').addEventListener('click',()=>setFmt(true));
 $('#photo').addEventListener('change',e=>{
   const f=e.target.files[0];if(!f)return;
   const img=new Image();
-  img.onload=()=>{photo=img;zoom=1;ox=oy=0;$('#zoom').value=1;$('#zoom').disabled=false;syncBtns();drawFrame()};
+  img.onload=()=>{photo=img;zoom=1;autoPos=true;$('#zoom').value=1;$('#zoom').disabled=false;syncBtns();drawFrame()};
   img.src=URL.createObjectURL(f);
 });
 $('#zoom').addEventListener('input',e=>{zoom=+e.target.value;drawFrame()});
