@@ -13,7 +13,7 @@
 <style>
 :root{
   color-scheme:light dark;
-  --navy:#13296B;--night:light-dark(#0C1C4A,#071131);--gold:#C9A25E;--gold-2:#E2C489;
+  --navy:#13296B;--night:light-dark(#173275,#071131);--gold:#C9A25E;--gold-2:#E2C489;
   --gold-ink:light-dark(#8A672A,#DDBD80);
   --green:#009E60;--yellow:#FCD116;--blue:#3A75C4;
   --bg:light-dark(#FFFFFF,#0A1330);--bg2:light-dark(#F2F4F9,#0E1A3E);
@@ -448,7 +448,7 @@ input[type=range]{width:100%;accent-color:var(--gold);min-height:32px}
 .disclaim{font-size:14px;color:#AFBADB;display:flex;gap:10px;align-items:center}
 .disclaim svg{width:18px;height:18px;color:var(--gold-2);flex:none}
 .stage{position:relative;display:grid;place-items:center;min-height:540px}
-.stage canvas{max-width:100%;max-height:640px;width:auto;height:auto;border-radius:16px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);cursor:grab;touch-action:none;background:#0C1C4A;transition:aspect-ratio .4s}
+.stage canvas{max-width:100%;max-height:640px;width:auto;height:auto;border-radius:16px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);cursor:grab;touch-action:none;background:var(--night);transition:aspect-ratio .4s}
 .stage canvas:active{cursor:grabbing}
 .stage .hint2{position:absolute;bottom:-34px;font-size:13.5px;color:#9DA9CC}
 .fmsg{min-height:22px;font-size:14px;color:var(--gold-2)}
@@ -506,6 +506,11 @@ footer h4{color:#fff;font-size:16px;margin-bottom:14px;font-family:var(--text);f
 footer a{color:#E6EBF7;text-decoration:none}
 footer a:hover{color:var(--gold-2)}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+.follow{margin-top:30px}
+.follow-l{display:flex;flex-wrap:wrap;gap:10px}
+.follow-l a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;transition:background .25s,color .25s,transform .25s var(--ease)}
+.follow-l a:hover{background:var(--gold);border-color:var(--gold);color:#0C1C4A;transform:translateY(-2px)}
+.follow-l svg{width:20px;height:20px}
 footer .cta-final{font-family:var(--display);font-size:clamp(26px,2.6vw,34px);color:#fff;line-height:1.15;margin-bottom:22px;font-weight:600}
 .legal{margin-top:56px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:13.5px;color:#93A0C4}
 .privacy{font-size:13.5px;color:#93A0C4;max-width:70ch;margin-top:18px}
@@ -547,7 +552,7 @@ footer .cta-final{font-family:var(--display);font-size:clamp(26px,2.6vw,34px);co
   .sp .ph small{color:light-dark(#6B7695,#9FAACB)}
   .sp .flag{color:light-dark(#13296B,#DCE2F2);background:light-dark(#fff,rgba(255,255,255,.08));border-color:light-dark(rgba(19,41,107,.14),rgba(255,255,255,.14))}
 }
-.snd{position:fixed;right:18px;bottom:58px;z-index:41;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 18px 0 14px;border-radius:99px;border:1px solid rgba(201,162,94,.55);background:#0C1C4A;color:#fff;font:600 14.5px Figtree,sans-serif;cursor:pointer;box-shadow:0 14px 30px -12px rgba(7,17,49,.7);transition:transform .3s var(--ease),opacity .3s}
+.snd{position:fixed;right:18px;bottom:58px;z-index:41;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 18px 0 14px;border-radius:99px;border:1px solid rgba(201,162,94,.55);background:var(--night);color:#fff;font:600 14.5px Figtree,sans-serif;cursor:pointer;box-shadow:0 14px 30px -12px rgba(7,17,49,.7);transition:transform .3s var(--ease),opacity .3s}
 .snd:hover{transform:translateY(-2px)}
 .snd:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .snd .eq{display:flex;align-items:flex-end;gap:3px;height:18px}
@@ -566,7 +571,7 @@ body.intro-on .snd,body.nudge-on .snd{opacity:0;pointer-events:none}
 @media(max-width:700px){.mock{display:none}}
 
 /* Intro du logo */
-.splash{position:fixed;inset:0;z-index:100;background:#0C1C4A;display:grid;place-items:center;align-content:center;gap:26px;clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.76,0,.24,1);animation:introsafe 0s 5s forwards}
+.splash{position:fixed;inset:0;z-index:100;background:var(--night);display:grid;place-items:center;align-content:center;gap:26px;clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.76,0,.24,1);animation:introsafe 0s 5s forwards}
 .splash.out{clip-path:inset(0 0 100% 0)}
 @keyframes introsafe{to{visibility:hidden}}
 .splash-in{position:relative;width:110px;height:110px;display:grid;place-items:center}
@@ -629,7 +634,7 @@ body:not(.intro-on) .floaters{opacity:1}
 @media(max-width:900px){.hero .fl{width:calc(var(--s) * .5)}.hero .fl.edge{width:calc(var(--s) * .45)}.hero .fl.mt{left:84%;top:1.5%}.hero .fl.mm{left:3%;top:57%}}
 
 /* Carte « Inscrivez-vous » */
-.nudge{position:fixed;left:24px;bottom:24px;z-index:42;width:min(390px,calc(100% - 32px));background:#0C1C4A;color:#fff;border-radius:18px;padding:20px 20px 18px;display:grid;grid-template-columns:48px 1fr;gap:14px;box-shadow:0 30px 70px -20px rgba(7,17,49,.65);border:1px solid rgba(201,162,94,.35);transform:translateY(calc(100% + 40px));opacity:0;transition:transform .7s var(--ease),opacity .5s}
+.nudge{position:fixed;left:24px;bottom:24px;z-index:42;width:min(390px,calc(100% - 32px));background:var(--night);color:#fff;border-radius:18px;padding:20px 20px 18px;display:grid;grid-template-columns:48px 1fr;gap:14px;box-shadow:0 30px 70px -20px rgba(7,17,49,.65);border:1px solid rgba(201,162,94,.35);transform:translateY(calc(100% + 40px));opacity:0;transition:transform .7s var(--ease),opacity .5s}
 .nudge.show{transform:none;opacity:1}
 .nudge[hidden]{display:none}
 .nudge img{width:48px}
@@ -747,7 +752,7 @@ body.nudge-on .fab.show{transform:translateY(140%)}
         <div><b id="cd-m">00</b><small>min</small></div>
         <div><b id="cd-s">00</b><small data-en="sec">sec</small></div>
       </div>
-      <p class="opening" data-en="Official opening at <b>3:00 pm</b> · Libreville time">Ouverture officielle à <b>15 h</b> · heure de Libreville</p>
+      <p class="opening" data-en="Welcome from <b>1:00 pm</b> · Official opening at <b>3:00 pm</b> · Libreville time">Accueil dès <b>13 h</b> · Ouverture officielle à <b>15 h</b> · heure de Libreville</p>
     </aside>
   </div>
 </section>
@@ -888,11 +893,18 @@ body.nudge-on .fab.show{transform:translateY(140%)}
 
     <ol class="timeline" id="timeline">
       <span class="prog-fill" id="prog-fill" aria-hidden="true"></span>
+      <li class="tl rv">
+        <div class="time" data-en="1:00 pm">13 h 00</div>
+        <div class="slot">
+          <span class="tag" data-en="Welcome">Accueil</span>
+          <h3 data-en="Welcome of participants and guests">Accueil des participants et des invités</h3>
+        </div>
+      </li>
       <li class="tl key rv">
         <div class="time" data-en="3:00 pm">15 h 00</div>
         <div class="slot">
           <span class="tag" data-en="Opening">Ouverture</span>
-          <h3 data-en="Official opening of the first Franceville Forum">Ouverture officielle de la 1re édition du Forum de Franceville</h3>
+          <h3 data-en="Official opening of the Forum by His Excellency Mr. Brice Clotaire OLIGUI NGUEMA, President of the Republic, Head of State, Head of Government">Ouverture officielle du Forum par Son Excellence Monsieur Brice Clotaire OLIGUI NGUEMA, Président de la République, Chef de l’État, Chef du Gouvernement</h3>
           <ul>
             <li data-en="Welcome address by the Mayor of Franceville, Mr. Fernand JOUMAS known as SALAMBA">Mot de bienvenue du Maire de Franceville, M. Fernand JOUMAS dit SALAMBA</li>
             <li data-en="Address by the Chair of the organizing committee">Allocution du Président du comité d’organisation</li>
@@ -940,12 +952,12 @@ body.nudge-on .fab.show{transform:translateY(140%)}
         </details>
       </li>
       <li class="tl key rv">
-        <div class="time" data-en="5:00 pm">17 h 00</div>
+        <div class="time" data-en="5:30 pm">17 h 30</div>
         <div class="slot">
           <span class="tag" data-en="Closing">Clôture</span>
-          <h3 data-en="Summary of proceedings and closing of the forum">Synthèse des travaux et clôture du forum</h3>
+          <h3 data-en="Closing of the Forum by the Scientific Committee">Clôture du Forum par le Comité scientifique</h3>
           <ul>
-            <li data-en="By the Scientific Committee">Par le Comité scientifique</li>
+            <li data-en="Summary of proceedings">Synthèse des travaux</li>
             <li>Cocktail</li>
           </ul>
         </div>
@@ -1148,6 +1160,7 @@ body.nudge-on .fab.show{transform:translateY(140%)}
         <img class="logo" src="assets/logo-bleu.png" alt="Forum de Franceville">
         <p class="cta-final" data-en="See you in Franceville on 27 December.">Rendez-vous à Franceville le 27 décembre.</p>
         <a class="btn btn-gold" href="#participer" data-go="choose" data-en="Register">Je m’inscris</a>
+        <div class="follow"><h4 data-en="Follow the forum">Suivez le forum</h4><div class="follow-l"><a href="https://www.facebook.com/profile.php?id=61597504417038" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.1h-3V8.5c0-.9.3-1.5 1.6-1.5h1.6V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.3H7.9v3.1h2.6V21z"/></svg></a><a href="https://www.instagram.com/forumdefranceville/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.linkedin.com/company/forumdefranceville/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 9h3.6v11H4.5zM6.3 3.6a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2zM10.3 9h3.4v1.5c.5-.9 1.7-1.8 3.5-1.8 3.7 0 4.3 2.4 4.3 5.5V20h-3.6v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20h-3.6z"/></svg></a><a href="https://www.youtube.com/@forumdefranceville" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a href="https://x.com/aForumFcv" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.3 4.7H5.5z"/></svg></a></div></div>
       </div>
       <div>
         <h4 data-en="Organizing committee">Comité d’organisation</h4>
