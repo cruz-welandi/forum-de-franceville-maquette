@@ -1,0 +1,1577 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Forum de Franceville 2026 · Mines : industrialiser et transformer localement</title>
+<meta name="claude:search" content="Maquette du site d'inscription du Forum de Franceville, 1re édition, sur les mines et la transformation locale. Une page unique bleu nuit et doré, avec programme, intervenants, trois formulaires d'inscription, cadre photo « J'y serai ! » et infos pratiques, en français et en anglais. Ressemble à un site vitrine d'événement institutionnel.">
+<meta name="description" content="Le Gabon a décidé de transformer ses minerais chez lui et s'en donne les moyens. Forum de Franceville, 27 décembre 2026 : programme et inscription.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --navy:#13296B;--night:light-dark(#0C1C4A,#071131);--gold:#C9A25E;--gold-2:#E2C489;
+  --gold-ink:light-dark(#8A672A,#DDBD80);
+  --green:#009E60;--yellow:#FCD116;--blue:#3A75C4;
+  --bg:light-dark(#FFFFFF,#0A1330);--bg2:light-dark(#F2F4F9,#0E1A3E);
+  --card:light-dark(#FFFFFF,#111E47);--ink:light-dark(#0E1B3D,#ECEFF7);
+  --head:light-dark(#13296B,#F3F5FB);--muted:light-dark(#4E5A77,#A8B2CB);
+  --line:light-dark(#DCE1EB,#24315C);--focus:#3A75C4;
+  --r:14px;--ease:cubic-bezier(.22,.8,.24,1);
+  --display:"Jost","Futura","Century Gothic",system-ui,sans-serif;
+  --text:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--display);color:var(--head);line-height:1.08;margin:0;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 1em}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+@media(max-width:600px){.wrap{width:calc(100% - 36px)}}
+
+
+/* Bandeau */
+.notice{background:var(--night);color:#E9EDF8;font-size:14px;text-align:center;padding:9px 24px}
+.notice b{color:var(--gold-2);font-weight:600}
+.notice a{color:var(--gold-2);font-weight:600;text-underline-offset:3px;margin-inline-start:6px;white-space:nowrap}
+
+/* En-tête */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.scrolled{border-color:var(--line);box-shadow:0 8px 30px -18px rgba(12,28,74,.35)}
+.bar{display:flex;align-items:center;gap:20px;height:78px;transition:height .3s var(--ease)}
+header.scrolled .bar{height:64px}
+.brand{flex:none;display:block;height:46px;transition:height .3s var(--ease)}
+header.scrolled .brand{height:38px}
+.brand img{height:100%;width:auto}
+:root[data-theme=dark] .brand img{filter:brightness(0) invert(1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand img{filter:brightness(0) invert(1)}}
+nav.main{margin-inline-start:auto;display:flex;gap:2px}
+nav.main a{position:relative;text-decoration:none;font-size:14.5px;font-weight:500;color:var(--muted);padding:8px 9px;border-radius:8px;transition:color .2s;white-space:nowrap}
+nav.main a:hover{color:var(--head)}
+nav.main a::after{content:"";position:absolute;left:9px;right:9px;bottom:2px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+nav.main a.on{color:var(--head)}nav.main a.on::after{transform:scaleX(1)}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px;flex:none}
+.lang button{border:0;background:none;padding:5px 10px;border-radius:99px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;min-height:30px}
+.lang button[aria-pressed=true]{background:var(--navy);color:#fff}
+:root[data-theme=dark] .lang button[aria-pressed=true]{background:var(--gold);color:#0C1C4A}
+.menu-btn{display:none;margin-inline-start:auto;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;place-items:center}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:18px;height:2px;background:var(--head);border-radius:2px;position:relative;transition:transform .3s var(--ease),background .2s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+body.menu-open .menu-btn span{background:transparent}
+body.menu-open .menu-btn span::before{transform:translateY(6px) rotate(45deg)}
+body.menu-open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:99px;border:1.5px solid transparent;font-weight:600;font-size:15.5px;text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background .25s,box-shadow .25s,color .25s,border-color .25s;white-space:nowrap}
+.btn svg{width:18px;height:18px;transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:var(--gold);color:#0C1C4A;box-shadow:0 10px 24px -12px rgba(201,162,94,.9)}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-navy{background:var(--navy);color:#fff;box-shadow:0 10px 24px -14px rgba(19,41,107,.9)}
+.btn-navy:hover{background:#1B3788}
+:root[data-theme=dark] .btn-navy{background:#2A4699}
+.btn-line{border-color:var(--line);color:var(--head);background:transparent}
+.btn-line:hover{border-color:var(--head)}
+.btn-ghost-light{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost-light:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.head-cta{flex:none}
+@media(max-width:1240px){nav.main a{padding:8px 7px;font-size:14px}nav.main a::after{left:7px;right:7px}}
+@media(max-width:1160px){nav.main a.lo{display:none}.menu-btn{display:grid;margin-inline-start:0}nav.main a{padding:8px 10px;font-size:14.5px}nav.main a::after{left:10px;right:10px}}
+@media(max-width:860px){nav.main a.mid{display:none}}
+@media(max-width:760px){.head-cta{display:none}}
+@media(max-width:640px){nav.main{display:none}.lang{margin-inline-start:auto}}
+
+/* Menu mobile */
+.drawer{position:fixed;inset:0;z-index:45;background:var(--bg);padding:120px 28px 32px;display:flex;flex-direction:column;gap:4px;opacity:0;visibility:hidden;transition:opacity .35s var(--ease),visibility .35s;overflow:auto}
+body.menu-open .drawer{opacity:1;visibility:visible}
+body.menu-open{overflow:hidden}
+.drawer a.lnk{font-family:var(--display);font-size:28px;font-weight:600;color:var(--head);text-decoration:none;padding:9px 0;border-bottom:1px solid var(--line);transform:translateY(14px);opacity:0;transition:transform .5s var(--ease),opacity .5s}
+body.menu-open .drawer a.lnk{transform:none;opacity:1}
+.drawer .btn{margin-top:22px}
+
+/* Hero */
+.hero{position:relative;background:var(--night);color:#fff;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 80% at 80% 10%,rgba(58,117,196,.32),transparent 60%),radial-gradient(60% 70% at 0% 100%,rgba(201,162,94,.14),transparent 60%)}
+.hero::after{content:"";position:absolute;right:-8%;top:50%;width:min(900px,70vw);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;border:1px solid rgba(201,162,94,.12);z-index:-1;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);min-height:min(760px,calc(100svh - 118px))}
+.hero-copy{padding:clamp(56px,8vw,110px) clamp(0px,4vw,56px) 64px 0;display:flex;flex-direction:column;justify-content:center}
+.edition{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);font-weight:600;font-size:17px;color:#fff;margin-bottom:22px}
+.edition em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;font-size:15px;color:#3B2A0A;background:linear-gradient(100deg,#B98B3E,#E9CF8F 45%,#C39A52);padding:3px 14px 4px 12px;border-radius:3px;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%)}
+.hero h1{font-size:clamp(38px,5.2vw,66px);line-height:1.02;letter-spacing:-.02em;text-transform:none;max-width:13ch}
+.hero h1{color:#fff}
+.hero h1 .gold{color:var(--gold-2)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin:26px 0 0;color:#C4CCE4;font-size:15.5px}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.meta svg{width:18px;height:18px;color:var(--gold-2);flex:none}
+.lead{font-size:clamp(19px,1.7vw,22px);line-height:1.45;color:#fff;max-width:34ch;margin:26px 0 30px;font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.patronage{margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:14px;font-style:italic;color:#AFBADB;max-width:60ch}
+.btn-light{background:#fff;color:#0C1C4A}
+.btn-light:hover{background:#E9EDF8}
+.hero-panel{position:relative;color:#fff;padding:clamp(56px,7vw,100px) 0 56px clamp(16px,3vw,40px);display:flex;flex-direction:column;justify-content:center;align-items:center;isolation:isolate;overflow:hidden}
+.orbit{position:relative;width:min(330px,70%);aspect-ratio:1}
+.orbit svg{position:absolute;inset:-22%;width:144%;height:144%;overflow:visible}
+.orbit circle{fill:none;stroke:var(--gold);stroke-opacity:.35;stroke-width:1}
+.orbit .spin{transform-origin:50% 50%;animation:spin 60s linear infinite}
+.orbit .spin2{transform-origin:50% 50%;animation:spin 90s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orbit img{position:relative;width:78%;margin:6% auto 0;filter:drop-shadow(0 20px 40px rgba(0,0,0,.35));animation:rise 1.4s .3s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.96)}}
+.datecard{margin-top:38px;display:flex;align-items:center;gap:18px;font-family:var(--display)}
+.datecard .d{font-size:72px;font-weight:700;line-height:.85;color:#fff}
+.datecard .my{font-size:20px;font-weight:600;line-height:1.05;color:var(--gold-2)}
+.datecard .pl{border-left:2px solid rgba(255,255,255,.25);padding-left:18px;font-family:var(--text);font-size:14.5px;line-height:1.35;color:#C9D2EA}
+.countdown{margin-top:30px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:min(380px,100%)}
+.countdown div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 4px 8px;text-align:center}
+.countdown b{display:block;font-family:var(--display);font-size:28px;font-weight:600;font-variant-numeric:tabular-nums;color:#fff;line-height:1.1}
+.countdown small{font-size:12.5px;color:#AFBADB}
+.opening{margin-top:14px;font-size:14px;color:#C9D2EA}
+.opening b{color:var(--gold-2);font-weight:600}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:48px 0 48px}
+  .hero-panel{padding:8px 0 56px}
+  .orbit{width:min(220px,60%)}
+}
+
+/* Sections */
+section{position:relative}
+.sec{padding:clamp(72px,9vw,120px) 0}
+.alt{background:var(--bg2)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--gold-ink);margin-bottom:14px}
+.kicker::before{content:"";width:32px;height:2px;border-radius:2px;background:var(--head);transform:scaleX(0);transform-origin:left;transition:transform .8s .2s var(--ease)}
+.kicker.in::before,.rv.in .kicker::before,.hero .kicker::before{transform:scaleX(1)}
+.vision .kicker::before,.frame-sec .kicker::before,.press .kicker::before{background:#fff}
+h2{font-size:clamp(32px,3.6vw,48px);max-width:20ch}
+.intro{font-size:18px;color:var(--muted);max-width:62ch;margin-top:18px}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:48px}
+
+/* Présentation */
+.pres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.pres .big{font-family:var(--display);font-size:clamp(24px,2.4vw,32px);line-height:1.25;color:var(--head);font-weight:500}
+.pres .big strong{color:var(--gold-ink);font-weight:600}
+.pres p{color:var(--muted);font-size:17px}
+.trio{margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.trio article{padding:34px 28px 8px 0;position:relative}
+.trio article+article{padding-left:28px;border-left:1px solid var(--line)}
+.trio h3{font-size:15px;font-family:var(--text);font-weight:600;color:var(--gold-ink);margin-bottom:14px;letter-spacing:0}
+.trio .fig{font-family:var(--display);font-size:clamp(26px,2.4vw,34px);font-weight:600;line-height:1.1;color:var(--head);margin-bottom:12px}
+.trio p{color:var(--muted);margin:0}
+@media(max-width:800px){.pres{grid-template-columns:1fr}.trio{grid-template-columns:1fr}.trio article+article{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+
+/* Vision */
+.vision{background:var(--night);color:#E6EBF7;overflow:hidden}
+.vision h2,.vision h3{color:#fff}
+.vision .kicker{color:var(--gold-2)}
+.vision .intro{color:#B9C3DF}
+.vision-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.vision p{color:#C4CCE4}
+.vision strong{color:#fff;font-weight:600}
+.road{margin-top:64px;position:relative}
+.road .track{position:absolute;left:0;right:0;top:11px;height:2px;background:rgba(255,255,255,.15)}
+.road .fill{position:absolute;left:0;top:11px;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold-2));width:0;transition:width 1.8s var(--ease)}
+.road.in .fill{width:100%}
+.road ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
+.road li{padding-top:38px;position:relative}
+.road li::before{content:"";position:absolute;top:4px;left:0;width:16px;height:16px;border-radius:50%;background:var(--night);border:2px solid var(--gold);transition:background .4s}
+.road li.now::before{background:var(--gold);box-shadow:0 0 0 6px rgba(201,162,94,.25)}
+.road .y{font-family:var(--display);font-size:26px;font-weight:600;color:var(--gold-2);line-height:1.1}
+.road .t{font-size:15px;color:#C4CCE4;margin-top:6px}
+@media(max-width:800px){
+  .vision-grid{grid-template-columns:1fr}
+  .road .track,.road .fill{left:7px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .road .fill{height:0;transition:height 1.8s var(--ease)}.road.in .fill{width:2px;height:100%}
+  .road ol{grid-template-columns:1fr;gap:26px}.road li{padding:0 0 0 40px}.road li::before{top:4px}
+}
+.shift{margin-top:72px;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.14)}
+.shift-row{display:grid;grid-template-columns:minmax(0,1fr) 60px minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.shift-row .from{color:#9DA9CC;font-size:17px}
+.shift-row .to{font-family:var(--display);font-size:clamp(20px,2vw,26px);font-weight:600;color:#fff}
+.shift-row .arrow{height:2px;background:var(--gold);position:relative;transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease)}
+.shift-row .arrow::after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left:7px solid var(--gold);border-right:0}
+.shift-row.in .arrow{transform:scaleX(1)}
+.shift-row .mean{color:#C4CCE4;font-size:15.5px}
+@media(max-width:800px){.shift-row{grid-template-columns:auto 36px 1fr;row-gap:6px}.shift-row .mean{grid-column:1/-1}}
+
+/* Le forum */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,40px)}
+.panel h3{font-size:24px;margin-bottom:14px}
+.panel p{color:var(--muted)}
+.panel p:last-child{margin:0}
+.goals{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;margin-top:24px}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.checks li{display:grid;grid-template-columns:26px 1fr;gap:12px;color:var(--ink)}
+.checks svg{width:22px;height:22px;color:var(--gold-ink);margin-top:2px}
+.decl{background:var(--navy);color:#fff;border:0}
+:root[data-theme=dark] .decl{background:#1A3176}
+.decl h3{color:#fff}
+.decl ol{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:16px}
+.decl li{counter-increment:d;display:grid;grid-template-columns:40px 1fr;gap:12px;color:#D6DDF0}
+.decl li::before{content:counter(d);font-family:var(--display);font-weight:600;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold-2);display:grid;place-items:center;font-size:15px}
+.decl li:first-child{color:#fff;font-weight:600}
+.aud{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.aud strong{font-family:var(--display);color:var(--head);margin-right:6px;font-size:18px}
+.chip{display:inline-block;padding:8px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14.5px;color:var(--ink)}
+@media(max-width:860px){.why,.goals{grid-template-columns:1fr}}
+
+/* Programme */
+.prog{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+.prog-side{position:sticky;top:110px}
+.prog-side .note{margin-top:28px;display:grid;gap:12px}
+.prog-side .note div{display:grid;grid-template-columns:22px 1fr;gap:12px;font-size:15px;color:var(--muted)}
+.prog-side .note svg{width:20px;height:20px;color:var(--gold-ink);margin-top:2px}
+.timeline{position:relative;list-style:none;margin:0;padding:0}
+.timeline::before{content:"";position:absolute;left:79px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.timeline .prog-fill{position:absolute;left:79px;top:10px;width:2px;height:0;background:linear-gradient(var(--gold),var(--navy));transition:height .2s linear}
+.tl{position:relative;display:grid;grid-template-columns:64px 1fr;gap:30px;padding-bottom:26px}
+.tl:last-child{padding-bottom:0}
+.tl .time{font-family:var(--display);font-weight:600;font-size:18px;color:var(--head);text-align:right;padding-top:14px;font-variant-numeric:tabular-nums}
+.tl .time.soft{color:var(--muted);font-size:14px;font-weight:500;font-family:var(--text)}
+.tl::after{content:"";position:absolute;left:73px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.alt .tl::after{background:var(--bg2)}
+.tl.key::after{background:var(--gold);box-shadow:0 0 0 5px rgba(201,162,94,.22)}
+.slot{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 22px;transition:border-color .3s,box-shadow .3s,transform .3s var(--ease)}
+.slot:hover{border-color:color-mix(in srgb,var(--gold) 60%,var(--line));box-shadow:0 18px 40px -28px rgba(12,28,74,.45)}
+.slot h3{font-size:20px;line-height:1.25}
+.slot .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--gold) 18%,transparent);color:var(--gold-ink);margin-bottom:8px}
+.slot ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.slot ul li{position:relative;padding-left:18px;color:var(--muted);font-size:15.5px}
+.slot ul li::before{content:"";position:absolute;left:2px;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.slot.panelx{padding:0;overflow:hidden}
+.slot.panelx summary{list-style:none;cursor:pointer;padding:18px 22px;display:grid;grid-template-columns:1fr 36px;gap:12px;align-items:center}
+.slot.panelx summary::-webkit-details-marker{display:none}
+.slot.panelx .pm{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .35s var(--ease),background .3s}
+.slot.panelx .pm svg{width:16px;height:16px}
+.slot.panelx[open] .pm{transform:rotate(45deg);background:var(--navy);color:#fff;border-color:var(--navy)}
+.slot.panelx .body{padding:0 22px 22px;color:var(--muted)}
+.slot.panelx .body p{font-size:15.5px}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.topics span{font-size:13.5px;padding:6px 12px;border-radius:99px;background:var(--bg2);color:var(--ink);border:1px solid var(--line)}
+.mod{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+.mod .av{width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--gold-2);display:grid;place-items:center;font-family:var(--display);font-weight:600;font-size:14px;flex:none}
+.mod b{color:var(--head);font-weight:600}
+@media(max-width:900px){.prog{grid-template-columns:1fr}.prog-side{position:static}}
+.tl .time{white-space:nowrap}
+@media(max-width:520px){.timeline::before,.timeline .prog-fill{left:70px}.tl{grid-template-columns:58px 1fr;gap:24px}.tl::after{left:64px}.tl .time{font-size:15px}}
+
+/* Intervenants */
+.speakers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.sp{border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line);transition:transform .45s var(--ease),box-shadow .45s}
+.sp:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(12,28,74,.55)}
+.sp .ph{aspect-ratio:4/4.3;background:var(--night);position:relative;display:grid;place-items:center;overflow:hidden}
+.sp .ph::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 30%,rgba(58,117,196,.35),transparent 70%)}
+.sp .ph img{position:absolute;width:62%;opacity:.08;right:-14%;bottom:-10%}
+.sp .ini{position:relative;font-family:var(--display);font-size:84px;font-weight:600;color:var(--gold-2);letter-spacing:.02em}
+.sp .ph small{position:absolute;bottom:14px;left:16px;font-size:12.5px;color:#9FAACB}
+.sp .flag{position:absolute;top:14px;left:16px;display:flex;gap:6px;align-items:center;font-size:13px;color:#DCE2F2;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:4px 10px;border-radius:99px}
+.sp .tx{padding:22px 22px 26px}
+.sp .hon{font-size:14px;color:var(--gold-ink);font-weight:600}
+.sp h3{font-size:24px;margin:4px 0 10px}
+.sp p{color:var(--muted);font-size:15.5px;margin:0}
+.more{border:1.5px dashed var(--line);border-radius:var(--r);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:32px;gap:16px;background:transparent}
+.more .dots{display:flex}
+.more .dots i{width:44px;height:44px;border-radius:50%;background:var(--bg2);border:2px solid var(--bg);margin-left:-10px}
+.more .dots i:first-child{margin-left:0}
+.more p{font-family:var(--display);font-size:22px;font-weight:500;color:var(--head);line-height:1.3;margin:0}
+@media(max-width:900px){.speakers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.speakers{grid-template-columns:1fr}}
+
+/* Participer */
+form.reg{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3.4vw,40px);box-shadow:0 30px 70px -50px rgba(12,28,74,.55)}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 18px}
+.full{grid-column:1/-1}
+.field{display:flex;flex-direction:column;gap:7px}
+.field label,.field .lbl{font-size:14.5px;font-weight:600;color:var(--head)}
+.field label i,.field .lbl i{font-style:normal;font-weight:400;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;min-height:50px;padding:12px 14px;border-radius:11px;border:1.5px solid var(--line);background:var(--bg);font-size:16px;transition:border-color .2s,box-shadow .2s}
+.field textarea{min-height:96px;resize:vertical}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:color-mix(in srgb,var(--navy) 40%,var(--line))}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 20%,transparent)}
+.field.bad input,.field.bad select,.field.bad textarea{border-color:#C8372D}
+.field .err{display:none;font-size:13.5px;color:#C8372D}
+:root[data-theme=dark] .field .err{color:#FF8A80}
+.field.bad .err{display:block}
+.field .hint{font-size:13.5px;color:var(--muted)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-flex;align-items:center;min-height:46px;padding:10px 18px;border-radius:11px;border:1.5px solid var(--line);font-weight:500;font-size:15px;color:var(--ink);transition:.2s}
+.seg input:checked+span{border-color:var(--navy);background:var(--navy);color:#fff}
+:root[data-theme=dark] .seg input:checked+span{background:var(--gold);border-color:var(--gold);color:#0C1C4A}
+.seg input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+.drop{position:relative;border:1.5px dashed var(--line);border-radius:12px;padding:18px;display:flex;align-items:center;gap:14px;background:var(--bg);transition:border-color .2s}
+.drop:hover{border-color:var(--navy)}
+.drop input{position:absolute;inset:0;opacity:0;cursor:pointer;min-height:0}
+.drop svg{width:26px;height:26px;color:var(--gold-ink);flex:none}
+.drop .fn{font-size:14.5px;color:var(--muted)}
+.drop .fn b{color:var(--head)}
+.comp{display:grid;gap:10px}
+.comp-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 46px;gap:10px;animation:pop .35s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(-6px)}}
+.comp-row input{min-height:46px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-size:16px}
+.icon-btn{width:46px;height:46px;border-radius:10px;border:1.5px solid var(--line);background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--muted)}
+.icon-btn:hover{color:#C8372D;border-color:#C8372D}
+.icon-btn svg{width:16px;height:16px}
+.add{justify-self:start;border:0;background:none;color:var(--navy);font-weight:600;cursor:pointer;padding:8px 0;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+:root[data-theme=dark] .add{color:var(--gold-2)}
+.add svg{width:18px;height:18px}
+.consent{display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:14px;color:var(--muted);align-items:start;cursor:pointer}
+.consent input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--navy)}
+.consent.bad{color:#C8372D}
+.fsubmit{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:8px;padding-top:22px;border-top:1px solid var(--line)}
+.fsubmit small{color:var(--muted);font-size:13.5px;max-width:36ch}
+.done{display:none;text-align:center;padding:30px 8px}
+.done .ok{width:72px;height:72px;margin:0 auto 18px;border-radius:50%;background:color-mix(in srgb,var(--green) 14%,transparent);display:grid;place-items:center}
+.done .ok svg{width:36px;height:36px;color:var(--green)}
+.done .ok path{stroke-dasharray:40;stroke-dashoffset:40}
+.done.show .ok path{animation:tick .6s .15s var(--ease) forwards}
+@keyframes tick{to{stroke-dashoffset:0}}
+.done h3{font-size:26px;margin-bottom:10px}
+.done p{color:var(--muted);max-width:44ch;margin:0 auto 22px}
+form.reg.sent .fbody{display:none}
+form.reg.sent .done{display:block}
+.fpanel{animation:fadeup .45s var(--ease)}
+@keyframes fadeup{from{opacity:0;transform:translateY(10px)}}
+.sample{font-size:13px;color:var(--muted);margin-top:14px;text-align:right}
+@media(max-width:560px){.fgrid{grid-template-columns:1fr}.comp-row{grid-template-columns:1fr 46px}.comp-row input:nth-child(2){grid-column:1}.comp-row .icon-btn{grid-row:1/3;grid-column:2;height:auto}}
+
+
+/* Participer : trois cartes */
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.offer{display:flex;flex-direction:column;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(24px,2.4vw,32px);transition:transform .45s var(--ease),box-shadow .45s}
+.offer:hover{transform:translateY(-5px);box-shadow:0 28px 56px -36px rgba(12,28,74,.55)}
+.offer h3{font-size:clamp(26px,2.2vw,30px)}
+.offer p{color:var(--muted);margin:0;font-size:15.5px}
+.o-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+.o-ic{width:50px;height:50px;border-radius:14px;background:color-mix(in srgb,var(--navy) 8%,transparent);color:var(--navy);display:grid;place-items:center;flex:none}
+:root[data-theme=dark] .o-ic{background:rgba(255,255,255,.07);color:var(--gold-2)}
+.o-ic svg{width:24px;height:24px}
+.o-tag{font-size:13px;font-weight:600;padding:5px 12px;border-radius:99px;background:color-mix(in srgb,var(--gold) 18%,transparent);color:var(--gold-ink)}
+.o-list{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:9px;flex:1;align-content:start}
+.o-list li{display:grid;grid-template-columns:20px 1fr;gap:10px;font-size:15px;color:var(--ink)}
+.o-list svg{width:18px;height:18px;color:var(--gold-ink);margin-top:3px}
+.o-dl{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+.o-dl b{color:var(--head);font-weight:600}
+.o-btn{width:100%;margin-top:6px;white-space:normal;text-align:center}
+.offer.feat{background:var(--night);border-color:transparent;box-shadow:0 30px 60px -36px rgba(12,28,74,.7)}
+.offer.feat h3{color:#fff}.offer.feat p{color:#C4CCE4}.offer.feat .o-list li{color:#E1E6F3}
+.offer.feat .o-ic{background:rgba(255,255,255,.08);color:var(--gold-2)}
+.offer.feat .o-tag{background:var(--gold);color:#0C1C4A}
+.offer.feat .o-list svg{color:var(--gold-2)}
+.offer.feat .o-dl{border-color:rgba(255,255,255,.14);color:#AFBADB}.offer.feat .o-dl b{color:#fff}
+@media(max-width:900px){.offers{grid-template-columns:1fr}}
+
+/* Fenêtre d'inscription */
+body.dlg-open{overflow:hidden}
+dialog#reg{padding:0;border:0;border-radius:22px;width:min(780px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 48px);background:var(--card);color:var(--ink);box-shadow:0 40px 100px -30px rgba(7,17,49,.6);overflow:hidden}
+dialog#reg[open]{animation:dlgin .5s var(--ease)}
+dialog#reg::backdrop{background:rgba(7,17,49,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:fade .35s ease}
+@keyframes dlgin{from{opacity:0;transform:translateY(28px) scale(.98)}}
+@keyframes fade{from{opacity:0}}
+.dlg{display:flex;flex-direction:column;max-height:calc(100dvh - 48px)}
+.dlg-head{display:flex;align-items:center;gap:14px;padding:20px 24px;border-bottom:1px solid var(--line);flex:none}
+.dlg-t{flex:1}
+.dlg-k{display:block;font-size:13.5px;font-weight:600;color:var(--gold-ink)}
+.dlg-head h2{font-size:clamp(22px,2.4vw,28px);max-width:none}
+.dlg-icon{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--head);flex:none;transition:background .2s,border-color .2s}
+.dlg-icon:hover{background:var(--bg2);border-color:var(--head)}
+.dlg-icon svg{width:20px;height:20px}
+.dlg-icon[hidden]{display:none}
+.dlg-body{overflow:auto;padding:clamp(20px,3vw,32px);overscroll-behavior:contain}
+.choose{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.choose[hidden]{display:none}
+.opt{display:grid;grid-template-rows:auto 1fr auto;gap:16px;align-items:start;text-align:left;padding:22px 20px 18px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;transition:border-color .25s,transform .3s var(--ease),box-shadow .3s}
+.opt:hover{border-color:var(--navy);transform:translateY(-2px);box-shadow:0 18px 36px -28px rgba(12,28,74,.6)}
+:root[data-theme=dark] .opt:hover{border-color:var(--gold)}
+.opt b{display:block;font-family:var(--display);font-size:20px;line-height:1.2;font-weight:600;color:var(--head);margin-bottom:6px}
+.opt small{display:block;font-size:14.5px;color:var(--muted);margin-top:2px}
+.opt .chev{width:36px;height:36px;padding:8px;border-radius:50%;border:1px solid var(--line);justify-self:end;color:var(--muted);transition:transform .3s var(--ease),background .3s,color .3s,border-color .3s}
+.opt:hover .chev{transform:translateX(4px);background:var(--navy);border-color:var(--navy);color:#fff}
+.opt .o-ic{width:52px;height:52px}
+.choose-note{grid-column:1/-1;margin:8px 0 0;font-size:14px;color:var(--muted);text-align:center}
+.fpanel{animation:fadeup .45s var(--ease)}
+.fpanel[hidden]{display:none}
+.fintro{margin-bottom:24px}
+.fintro p{color:var(--muted);margin:0}
+.steps{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:s}
+.steps li{counter-increment:s;font-size:14px;line-height:1.4;color:var(--ink);padding:14px;border-radius:12px;background:var(--bg2)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--display);font-weight:600;font-size:14px;margin-bottom:8px}
+#reg form.reg{border:0;box-shadow:none;padding:0;background:none;border-radius:0}
+@media(max-width:640px){
+  dialog#reg{width:100%;max-height:100dvh;height:100dvh;border-radius:0;margin:0;inset:0}
+  .dlg{max-height:100dvh;height:100%}
+  .dlg-head{padding:14px 16px}
+  .steps{grid-template-columns:1fr 1fr}
+  .choose{grid-template-columns:1fr}
+  .opt{grid-template-columns:50px 1fr 36px;grid-template-rows:none;align-items:center;padding:16px}
+}
+
+/* Presse & partenaires */
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.duo .panel{display:flex;flex-direction:column;gap:6px}
+.duo .panel .btn{align-self:flex-start;margin-top:14px}
+.press{background:var(--navy);color:#fff;border:0;position:relative;overflow:hidden}
+:root[data-theme=dark] .press{background:#1A3176}
+.press::after{content:"";position:absolute;right:-60px;bottom:-60px;width:260px;height:260px;background:url(assets/mark-dore.png) center/contain no-repeat;opacity:.1}
+.press h3{color:#fff}.press p{color:#D3DAEE}
+.press .kicker{color:var(--gold-2)}
+.press .deadline{display:inline-flex;gap:8px;align-items:center;font-weight:600;color:var(--gold-2);font-size:15px}
+.mailnote{font-size:13.5px;color:var(--muted);margin-top:8px}
+@media(max-width:800px){.duo{grid-template-columns:1fr}}
+
+/* J'y serai */
+.frame-sec{background:var(--night);color:#E6EBF7;overflow:hidden}
+.frame-sec h2{color:#fff}.frame-sec .kicker{color:var(--gold-2)}.frame-sec .intro{color:#B9C3DF}
+.frame-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.ctrl{margin-top:30px;display:grid;gap:22px}
+.ctrl .lbl{font-size:14px;font-weight:600;color:#fff;margin-bottom:8px;display:block}
+.toggle{display:inline-flex;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:99px;padding:4px}
+.toggle button{border:0;background:none;color:#C4CCE4;padding:8px 16px;border-radius:99px;cursor:pointer;font-weight:600;font-size:14.5px;min-height:40px}
+.toggle button[aria-pressed=true]{background:var(--gold);color:#0C1C4A}
+.toggle .soon{display:inline-block;margin-left:4px;padding:2px 7px;border-radius:99px;font-size:11.5px;font-weight:600;background:rgba(255,255,255,.12);color:#E2C489;vertical-align:1px}
+.toggle button[aria-pressed=true] .soon{background:rgba(12,28,74,.14);color:#0C1C4A}
+input[type=range]{width:100%;accent-color:var(--gold);min-height:32px}
+.fbtns{display:flex;flex-wrap:wrap;gap:12px}
+.fbtns .btn[disabled]{opacity:.45;cursor:not-allowed}
+.disclaim{font-size:14px;color:#AFBADB;display:flex;gap:10px;align-items:center}
+.disclaim svg{width:18px;height:18px;color:var(--gold-2);flex:none}
+.stage{position:relative;display:grid;place-items:center;min-height:540px}
+.stage canvas{max-width:100%;max-height:640px;width:auto;height:auto;border-radius:16px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);cursor:grab;touch-action:none;background:#0C1C4A;transition:aspect-ratio .4s}
+.stage canvas:active{cursor:grabbing}
+.stage .hint2{position:absolute;bottom:-34px;font-size:13.5px;color:#9DA9CC}
+.fmsg{min-height:22px;font-size:14px;color:var(--gold-2)}
+@media(max-width:900px){
+  /* Tablette et téléphone : aperçu d'abord, réglages dessous */
+  .frame-grid{display:flex;flex-wrap:wrap;align-items:flex-start;gap:18px 12px}
+  .frame-grid > div:first-child,.frame-grid .ctrl,.frame-grid .fbtns{display:contents}
+  .frame-grid > div:first-child > *,.frame-grid .ctrl > *,.frame-grid .fbtns > *,.frame-grid .stage{flex:1 1 100%;min-width:0}
+  .frame-grid .kicker,.frame-grid h2,.frame-grid .intro{order:1;margin:0}
+  .frame-grid .stage{order:2;min-height:0;padding-bottom:0;margin-top:6px;gap:10px}
+  .frame-grid .stage .hint2{position:static}
+  .stage canvas{max-height:60vh}
+  .frame-grid label[for=photo]{order:3;flex:0 1 auto;margin-inline:auto;padding-inline:30px}
+  .frame-grid .ctrl > div:has(#zoom){order:4}
+  .frame-grid .ctrl > div:has(#mdl-serai){order:5}
+  .frame-grid .ctrl > div:has(#fmt-sq){order:6}
+  .frame-grid #dl,.frame-grid #share{order:7;flex:0 1 auto}
+  .frame-grid #dl{margin-left:auto}.frame-grid #share{margin-right:auto}
+  .frame-grid .social{order:8;margin-top:4px;justify-content:center}
+  .frame-grid .fmsg{order:9;min-height:0;text-align:center}
+  .frame-grid .disclaim{order:10;justify-content:center}
+  .frame-grid .ctrl > div:has(#zoom),.frame-grid .ctrl > div:has(#mdl-serai),.frame-grid .ctrl > div:has(#fmt-sq){text-align:center}
+  .frame-grid .ctrl .lbl{margin-inline:auto}
+  .frame-grid #zoom{width:min(100%,280px)}
+}
+
+/* Infos pratiques */
+.infos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.info{padding:28px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:16px;background:var(--card);transition:background .3s}
+.info:hover{background:var(--bg2)}
+.info .ic{width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--navy) 8%,transparent);display:grid;place-items:center;color:var(--navy)}
+:root[data-theme=dark] .info .ic{color:var(--gold-2);background:rgba(255,255,255,.06)}
+.info .ic svg{width:22px;height:22px}
+.info h3{font-size:14.5px;font-family:var(--text);font-weight:600;color:var(--gold-ink);margin-bottom:6px;letter-spacing:0}
+.info p{margin:0;color:var(--ink);font-size:16px}
+@media(max-width:900px){.infos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.infos{grid-template-columns:1fr}}
+.faq{margin-top:64px;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,80px)}
+.faq h3{font-size:32px}
+.qa{border-bottom:1px solid var(--line)}
+.qa:first-child{border-top:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 36px;gap:16px;align-items:center;padding:22px 0;font-family:var(--display);font-size:20px;font-weight:600;color:var(--head)}
+.qa summary::-webkit-details-marker{display:none}
+.qa .pm{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .35s var(--ease),background .3s}
+.qa .pm svg{width:16px;height:16px}
+.qa[open] .pm{transform:rotate(45deg);background:var(--navy);color:#fff;border-color:var(--navy)}
+.qa p{color:var(--muted);padding:0 50px 22px 0;margin:0;animation:fadeup .4s var(--ease)}
+@media(max-width:800px){.faq{grid-template-columns:1fr}}
+
+/* Pied de page */
+footer{background:var(--night);color:#C4CCE4;padding:72px 0 28px;position:relative}
+.fgrid2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
+footer .logo{height:52px;width:auto;filter:brightness(0) invert(1);margin-bottom:22px}
+footer h4{color:#fff;font-size:16px;margin-bottom:14px;font-family:var(--text);font-weight:600}
+footer a{color:#E6EBF7;text-decoration:none}
+footer a:hover{color:var(--gold-2)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+footer .cta-final{font-family:var(--display);font-size:clamp(26px,2.6vw,34px);color:#fff;line-height:1.15;margin-bottom:22px;font-weight:600}
+.legal{margin-top:56px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:13.5px;color:#93A0C4}
+.privacy{font-size:13.5px;color:#93A0C4;max-width:70ch;margin-top:18px}
+@media(max-width:860px){.fgrid2{grid-template-columns:1fr}}
+
+/* Bouton mobile flottant */
+.fab{position:fixed;left:16px;right:16px;bottom:14px;z-index:40;display:none;transform:translateY(120%);transition:transform .45s var(--ease)}
+.fab.show{transform:none}
+.fab .btn{width:100%;box-shadow:0 16px 30px -10px rgba(12,28,74,.6)}
+@media(max-width:700px){.fab{display:block}}
+
+/* Révélation au défilement */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+.hero .st{opacity:0;transform:translateY(18px);animation:in .9s var(--ease) forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.st1{animation-delay:.1s!important}.st2{animation-delay:.2s!important}.st3{animation-delay:.32s!important}.st4{animation-delay:.44s!important}.st5{animation-delay:.56s!important}.st6{animation-delay:.68s!important}
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--gold);z-index:70;width:0}
+.mock{position:fixed;right:18px;bottom:18px;z-index:39;font-size:12.5px;background:var(--card);border:1px solid var(--line);color:var(--muted);padding:6px 12px;border-radius:99px;box-shadow:0 8px 20px -12px rgba(0,0,0,.3)}
+@media(max-width:700px){.mock{display:none}}
+
+/* Intro du logo */
+.splash{position:fixed;inset:0;z-index:100;background:#0C1C4A;display:grid;place-items:center;align-content:center;gap:26px;clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.76,0,.24,1);animation:introsafe 0s 5s forwards}
+.splash.out{clip-path:inset(0 0 100% 0)}
+@keyframes introsafe{to{visibility:hidden}}
+.splash-in{position:relative;width:110px;height:110px;display:grid;place-items:center}
+.splash-ring{position:absolute;inset:-22px;width:calc(100% + 44px);height:calc(100% + 44px);transform:rotate(-90deg)}
+.splash-ring circle{fill:none;stroke:#C9A25E;stroke-width:1.4;stroke-dasharray:604;stroke-dashoffset:604;animation:ring 1.2s .1s cubic-bezier(.65,0,.35,1) forwards}
+@keyframes ring{to{stroke-dashoffset:0}}
+.splash-in img{width:80%;clip-path:circle(0% at 30% 40%);animation:markin 1s .35s cubic-bezier(.65,0,.35,1) forwards}
+@keyframes markin{to{clip-path:circle(80% at 50% 50%)}}
+.splash-name{font-family:var(--display);font-weight:600;color:#fff;font-size:17px;opacity:0;transform:translateY(10px);animation:in .8s .8s var(--ease) forwards}
+.splash-name span{color:#E2C489;font-weight:500}
+body.intro-on{overflow:hidden}
+body.intro-on .hero .st{animation-play-state:paused}
+
+/* Titres mot par mot */
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em;transition:transform .4s var(--ease),color .3s}
+.split .wi{display:inline-block;transform:translateY(110%)}
+.split.in .wi{animation:wordup .9s var(--ease) both;animation-delay:calc(var(--i) * 55ms + .05s)}
+@keyframes wordup{from{transform:translateY(110%)}to{transform:none}}
+.rv.split{opacity:1;transform:none}
+.split .w:hover{transform:translateY(-4px);color:var(--gold-ink)}
+.hero h1 .w:hover,.vision h2 .w:hover,.frame-sec h2 .w:hover{color:var(--gold-2)}
+
+/* Minerais flottants */
+.floaters{position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0;transition:opacity 1.6s .2s ease}
+body:not(.intro-on) .floaters{opacity:1}
+.hero-grid,.vision .wrap{position:relative;z-index:1}
+.fl{position:absolute;left:var(--x);top:var(--y);width:calc(var(--s) * 1.3);aspect-ratio:1;translate:calc(var(--px,0px) * var(--z,1)) calc((var(--py,0px) + var(--sy,0px)) * var(--z,1));transition:translate .9s var(--ease)}
+.fl img{display:block;width:100%;height:100%;object-fit:contain;animation:float var(--d) ease-in-out infinite;filter:drop-shadow(0 18px 20px rgba(0,0,0,.45)) drop-shadow(0 0 14px rgba(201,162,94,.18))}
+.fl.soft img{filter:blur(2.5px);opacity:.6}
+@keyframes float{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-18px) rotate(calc(var(--r) + 9deg))}}
+@media(max-width:900px){.fl{width:calc(var(--s) * .8)}.fl.hm{display:none}.fl.soft img{opacity:.45}}
+
+/* Minerais sur tous les fonds bleus */
+.has-fl{position:relative;overflow:hidden;isolation:isolate}
+.has-fl > :not(.floaters){position:relative;z-index:1}
+.splash .floaters{opacity:1}
+.splash > :not(.floaters){position:relative;z-index:1}
+.offer.feat .fl.soft img,.decl .fl.soft img,.press .fl.soft img{opacity:.5}
+
+/* Affiche officielle */
+.poster{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:clamp(24px,4vw,60px);align-items:center;margin-top:56px;padding:clamp(20px,3vw,40px);background:var(--card);border:1px solid var(--line);border-radius:22px}
+.poster-img{display:block;border-radius:12px;overflow:hidden;box-shadow:0 34px 60px -32px rgba(12,28,74,.55);transition:transform .5s var(--ease),box-shadow .5s}
+.poster-img:hover{transform:translateY(-6px) rotate(-.8deg);box-shadow:0 44px 70px -30px rgba(12,28,74,.6)}
+.poster-img img{display:block;width:100%;height:auto}
+.poster h3{font-size:clamp(24px,2.4vw,32px);margin:10px 0 10px}
+.poster p{color:var(--muted);max-width:52ch}
+.poster-facts{list-style:none;margin:20px 0 24px;padding:0;display:grid;gap:10px;font-size:15px}
+.poster-facts li{display:grid;grid-template-columns:70px 1fr;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.poster-facts b{color:var(--gold-ink);font-weight:600}
+.poster-b{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.poster-b .btn svg{width:18px;height:18px}
+.poster-see{color:var(--head);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--gold)}
+@media(max-width:720px){.poster{grid-template-columns:1fr}.poster-img{max-width:260px}}
+
+/* Pierres de l'accueil : moins nombreuses, plus grandes, éclairées */
+.hero .fl{width:var(--s)}
+.hero .fl img{filter:brightness(.95) contrast(1.35) sepia(.08) drop-shadow(-3px -4px 3px rgba(232,186,104,.55)) drop-shadow(4px 4px 10px rgba(110,150,230,.22)) drop-shadow(0 28px 34px rgba(0,0,0,.6))}
+.hero .fl.deep img{filter:brightness(1) contrast(1.2) sepia(.15) blur(9px);opacity:.8}
+.hero .orbit img{filter:drop-shadow(0 0 24px rgba(201,162,94,.35))}
+@media(max-width:900px){.hero .fl{width:calc(var(--s) * .5)}.hero .fl.edge{width:calc(var(--s) * .45)}.hero .fl.mt{left:84%;top:1.5%}.hero .fl.mm{left:3%;top:57%}}
+
+/* Carte « Inscrivez-vous » */
+.nudge{position:fixed;left:24px;bottom:24px;z-index:42;width:min(390px,calc(100% - 32px));background:#0C1C4A;color:#fff;border-radius:18px;padding:20px 20px 18px;display:grid;grid-template-columns:48px 1fr;gap:14px;box-shadow:0 30px 70px -20px rgba(7,17,49,.65);border:1px solid rgba(201,162,94,.35);transform:translateY(calc(100% + 40px));opacity:0;transition:transform .7s var(--ease),opacity .5s}
+.nudge.show{transform:none;opacity:1}
+.nudge[hidden]{display:none}
+.nudge img{width:48px}
+.nudge b{display:block;font-family:var(--display);font-size:19px;line-height:1.2;font-weight:600;padding-right:30px}
+.nudge p{font-size:14px;color:#C4CCE4;margin:6px 0 14px}
+.nudge-b{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.nudge .btn{min-height:42px;padding:9px 18px;font-size:14.5px}
+.nudge-later{background:none;border:0;color:#C4CCE4;cursor:pointer;font-weight:600;min-height:42px;padding:0 12px}
+.nudge-later:hover{color:#fff}
+.nudge-x{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center}
+.nudge-x:hover{background:rgba(255,255,255,.16)}
+.nudge-x svg{width:15px;height:15px}
+body.nudge-on .fab.show{transform:translateY(140%)}
+@media(max-width:700px){.nudge{left:12px;right:12px;bottom:12px;width:auto}}
+
+/* Réseaux sociaux du cadre */
+.social{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;color:#AFBADB}
+.soc{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#fff;text-decoration:none;font-weight:600;font-size:14px;transition:background .25s,transform .25s var(--ease)}
+.soc:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
+.soc svg{width:16px;height:16px}
+
+@media(prefers-reduced-motion:reduce){
+  .splash{display:none}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;transition-duration:.001ms!important;transition-delay:0s!important}
+  html{scroll-behavior:auto}.rv,.hero .st{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="intro-on">
+<div class="splash" id="intro" aria-hidden="true">
+  <div class="floaters" aria-hidden="true"><span class="fl" style="--x:22%;--y:24%;--s:56px;--r:-12deg;--z:1"><img src="assets/mn-1.webp" alt="" decoding="async"></span><span class="fl" style="--x:78%;--y:20%;--s:34px;--r:18deg;--z:1"><img src="assets/mn-2.webp" alt="" decoding="async"></span><span class="fl" style="--x:82%;--y:74%;--s:70px;--r:8deg;--z:1"><img src="assets/mn-3.webp" alt="" decoding="async"></span><span class="fl" style="--x:16%;--y:76%;--s:30px;--r:-24deg;--z:1"><img src="assets/mn-4.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:50%;--y:10%;--s:18px;--r:30deg;--z:1"><img src="assets/mn-5.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:60%;--y:88%;--s:22px;--r:-6deg;--z:1"><img src="assets/mn-6.webp" alt="" decoding="async"></span></div>
+  <div class="splash-in">
+    <svg class="splash-ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96"/></svg>
+    <img src="assets/mark-dore.png" alt="">
+  </div>
+  <div class="splash-name">Forum de Franceville <span>· 1<sup>re</sup> édition</span></div>
+</div>
+<div class="progress" id="progress"></div>
+
+<div class="notice" data-en="<b>Limited seats.</b> Admission is free, accreditation is required. Register now."><b>Places limitées.</b> L’entrée est gratuite, l’accréditation est obligatoire. Inscrivez-vous dès maintenant.</div>
+
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#accueil" aria-label="Forum de Franceville, accueil"><img src="assets/logo-bleu.png" alt="Forum de Franceville"></a>
+    <nav class="main" aria-label="Menu principal">
+      <a class="lo" href="#accueil" data-en="Home">Accueil</a>
+      <a class="mid" href="#forum" data-en="The Forum">Le forum</a>
+      <a href="#programme" data-en="Programme">Programme</a>
+      <a class="mid" href="#intervenants" data-en="Speakers">Intervenants</a>
+      <a href="#participer" data-en="Attend">Participer</a>
+      <a class="lo" href="#partenaires" data-en="Partners">Partenaires</a>
+      <a class="lo" href="#presse" data-en="Press">Presse</a>
+      <a class="lo" href="#infos" data-en="Practical info">Infos pratiques</a>
+      <a class="lo" href="#jyserai" data-en="I’ll be there!">J’y serai !</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue">
+      <button type="button" id="lang-fr" aria-pressed="true">FR</button>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-navy head-cta" href="#participer" data-go="choose" data-en="Register">Je m’inscris</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <a class="lnk" href="#accueil" data-en="Home">Accueil</a>
+  <a class="lnk" href="#forum" data-en="The Forum">Le forum</a>
+  <a class="lnk" href="#programme" data-en="Programme">Programme</a>
+  <a class="lnk" href="#intervenants" data-en="Speakers">Intervenants</a>
+  <a class="lnk" href="#participer" data-en="Attend">Participer</a>
+  <a class="lnk" href="#partenaires" data-en="Partners">Partenaires</a>
+  <a class="lnk" href="#presse" data-en="Press">Presse</a>
+  <a class="lnk" href="#infos" data-en="Practical information">Infos pratiques</a>
+  <a class="lnk" href="#jyserai" data-en="I’ll be there!">J’y serai !</a>
+  <a class="btn btn-gold" href="#participer" data-go="choose" data-en="Register">Je m’inscris</a>
+</div>
+
+<main>
+<!-- ACCUEIL -->
+<section class="hero" id="accueil">
+  <div class="floaters" id="hero-fl" aria-hidden="true"><span class="fl mt" style="--x:50%;--y:8%;--s:130px;--r:-8deg;--z:1.3"><img src="assets/mn-3.webp" alt="" decoding="async"></span><span class="fl mm" style="--x:52%;--y:60%;--s:82px;--r:14deg;--z:1"><img src="assets/mn-5.webp" alt="" decoding="async"></span><span class="fl" style="--x:81%;--y:18%;--s:30px;--r:20deg;--z:0.6"><img src="assets/mn-6.webp" alt="" decoding="async"></span><span class="fl edge" style="--x:85%;--y:24%;--s:250px;--r:-12deg;--z:1.6"><img src="assets/mn-1.webp" alt="" decoding="async"></span><span class="fl deep hm" style="--x:83%;--y:74%;--s:320px;--r:10deg;--z:2.2"><img src="assets/mn-4.webp" alt="" decoding="async"></span><span class="fl deep hm" style="--x:40%;--y:90%;--s:220px;--r:-16deg;--z:2"><img src="assets/mn-2.webp" alt="" decoding="async"></span><span class="fl deep hm" style="--x:-4%;--y:30%;--s:150px;--r:24deg;--z:1.8"><img src="assets/mn-6.webp" alt="" decoding="async"></span></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="edition st st1"><span data-en="FRANCEVILLE FORUM">FORUM DE FRANCEVILLE</span><em data-en="First edition">1<sup>re</sup> édition</em></div>
+      <h1 class="st st2" data-en="Mining: industrializing and <span class='gold'>processing locally</span>">Mines : industrialiser et <span class="gold">transformer localement</span></h1>
+      <div class="meta st st3">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-en="Sunday, 27 December 2026">Dimanche 27 décembre 2026</span></span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-en="Marcel Sandoungout Hall, Franceville, Gabon">Salle Marcel Sandoungout, Franceville, Gabon</span></span>
+      </div>
+      <p class="lead st st4" data-en="Gabon has decided to process its minerals at home. Today, it is giving itself the means to do so.">Le Gabon a décidé de transformer ses minerais chez lui. Aujourd’hui, il s’en donne les moyens.</p>
+      <div class="ctas st st5">
+        <a class="btn btn-light" href="#participer" data-go="invites"><span data-en="Confirm my attendance">Confirmer ma participation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-gold" href="#participer" data-go="public"><span data-en="Reserve my seat">Je réserve ma place</span></a>
+        <a class="btn btn-ghost-light" href="#programme" data-en="View the programme">Voir le programme</a>
+      </div>
+      <p class="patronage st st6" data-en="Under the High Patronage of His Excellency Brice Clotaire OLIGUI NGUEMA, President of the Republic, Head of State, Head of Government">Sous le Haut Patronage de Son Excellence Brice Clotaire OLIGUI NGUEMA, Président de la République, Chef de l’État, Chef du Gouvernement</p>
+    </div>
+    <aside class="hero-panel" aria-label="Date du forum">
+      <div class="orbit">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <g class="spin"><circle cx="100" cy="100" r="98" stroke-dasharray="2 6"/></g>
+          <circle cx="100" cy="100" r="84"/>
+          <g class="spin2"><circle cx="100" cy="100" r="70" stroke-dasharray="40 14" stroke-opacity=".5"/></g>
+        </svg>
+        <img src="assets/mark-dore.png" alt="">
+      </div>
+      <div class="datecard">
+        <div class="d">27</div>
+        <div class="my" data-en="DEC<br>2026">DÉC<br>2026</div>
+        <div class="pl">Salle Marcel<br>Sandoungout<br>Franceville</div>
+      </div>
+      <div class="countdown" id="countdown" aria-live="off">
+        <div><b id="cd-d">00</b><small data-en="days">jours</small></div>
+        <div><b id="cd-h">00</b><small data-en="hours">heures</small></div>
+        <div><b id="cd-m">00</b><small>min</small></div>
+        <div><b id="cd-s">00</b><small data-en="sec">sec</small></div>
+      </div>
+      <p class="opening" data-en="Official opening at <b>3:00 pm</b> · Libreville time">Ouverture officielle à <b>15 h</b> · heure de Libreville</p>
+    </aside>
+  </div>
+</section>
+
+<!-- PRÉSENTATION -->
+<section class="sec" id="forum">
+  <div class="wrap">
+    <div class="kicker rv" data-en="Overview">Présentation</div>
+    <div class="pres">
+      <p class="big rv" data-en="Gabon has decided to <strong>gradually process its minerals on its own soil</strong>. This commitment covers all its mineral resources.">Le Gabon a pris la décision de <strong>transformer progressivement ses minerais sur son sol</strong>. Cette volonté vaut pour toutes ses ressources minières.</p>
+      <div class="rv d1">
+        <p data-en="To achieve this ambition, the country is building plants, preparing its energy supply, training its young people and working with investors. The main goal is Gabon’s development and better living conditions for its people.">Pour réaliser cette ambition, le pays construit des usines, prépare l’énergie, forme sa jeunesse et s’associe à des investisseurs. L’objectif principal est le développement du Gabon et une amélioration des conditions de vie pour sa population.</p>
+        <p data-en="On 27 December, Franceville brings together companies mining different minerals, investors, financiers and former Heads of State. Two panels, one day, at the heart of Gabon’s mining sector.">Le 27 décembre, Franceville réunit des entreprises qui exploitent différents minerais, des investisseurs, des financiers et d’anciens Chefs d’État. Deux panels, une journée, au cœur du secteur minier gabonais.</p>
+      </div>
+    </div>
+    <div class="trio">
+      <article class="rv">
+        <h3 data-en="A decision">Une décision</h3>
+        <div class="fig" data-en="1 January 2029">1er janvier 2029</div>
+        <p data-en="Process our minerals in Gabon. For manganese, the date is set: no more raw exports from 1 January 2029.">Transformer nos minerais au Gabon. Pour le manganèse, la date est fixée : plus d’exportation brute à partir du 1er janvier 2029.</p>
+      </article>
+      <article class="rv d1">
+        <h3 data-en="The means">Des moyens</h3>
+        <div class="fig">Moanda · Mounana</div>
+        <p data-en="Plants in Moanda and Mounana. The Grand Poubara dam. A school of mining and metallurgy.">Des usines à Moanda et à Mounana. Le barrage de Grand Poubara. Une école des mines et de la métallurgie.</p>
+      </article>
+      <article class="rv d2">
+        <h3 data-en="A goal">Un but</h3>
+        <div class="fig" data-en="The country’s development">Le développement du pays</div>
+        <p data-en="Jobs, stronger Gabonese companies and cities where life is good.">Des emplois, des entreprises gabonaises plus fortes et des villes où il fait bon vivre.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="sec vision" id="vision">
+  <div class="floaters" aria-hidden="true"><span class="fl" style="--x:90%;--y:6%;--s:64px;--r:-8deg;--z:1"><img src="assets/mn-3.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:3%;--y:58%;--s:40px;--r:14deg;--z:1"><img src="assets/mn-4.webp" alt="" decoding="async"></span><span class="fl" style="--x:94%;--y:56%;--s:32px;--r:-20deg;--z:1"><img src="assets/mn-5.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:48%;--y:2%;--s:20px;--r:25deg;--z:0.6"><img src="assets/mn-6.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:62%;--y:96%;--s:26px;--r:-10deg;--z:0.8"><img src="assets/mn-1.webp" alt="" decoding="async"></span><span class="fl soft hm" style="--x:7%;--y:10%;--s:26px;--r:18deg;--z:0.7"><img src="assets/mn-2.webp" alt="" decoding="async"></span><span class="fl soft hm" style="--x:30%;--y:92%;--s:16px;--r:-28deg;--z:0.5"><img src="assets/mn-3.webp" alt="" decoding="async"></span></div>
+  <div class="wrap">
+    <div class="vision-grid">
+      <div>
+        <div class="kicker rv" data-en="The vision">La vision</div>
+        <h2 class="rv d1" data-en="By 2035, an industrial Gabon that processes what it extracts.">À l’horizon 2035, un Gabon industriel, qui transforme ce qu’il extrait.</h2>
+      </div>
+      <div class="rv d2">
+        <p data-en="For the Head of State, processing our minerals in Gabon is a choice of economic sovereignty and a lever for development. On 15 December 2026, in the Council of Ministers, he instructed the Government to present the <strong>National Plan for the Processing of Mineral Resources for 2027-2035</strong>.">Pour le Chef de l’État, transformer nos minerais au Gabon est un choix de souveraineté économique et un levier de développement. Le 15 décembre 2026, en Conseil des ministres, il a chargé le Gouvernement de lui présenter le <strong>Plan national de transformation des ressources minérales pour la période 2027-2035</strong>.</p>
+        <p data-en="The plan is now being drawn up. It will identify priority sectors, starting with manganese, and set processing targets and a timetable. A ten-year gas plan is to supply the energy the plants need.">Ce plan est en cours d’élaboration. Il désignera les filières prioritaires, à commencer par le manganèse. Il fixera aussi les niveaux de transformation à atteindre et le calendrier. Un plan décennal du gaz doit l’accompagner, pour fournir l’énergie nécessaire aux usines.</p>
+        <p data-en="The Franceville Forum is part of this vision. It brings together those who can move it forward, where the resources are, close to the people. Its discussions may contribute to the preparation of the Plan.">Le Forum de Franceville s’inscrit dans cette vision. Il réunit ceux qui peuvent la faire avancer, là où se trouvent les ressources, au plus près des populations. Les échanges de Franceville pourront contribuer à la préparation de ce Plan.</p>
+      </div>
+    </div>
+
+    <div class="road" id="road">
+      <div class="track"></div><div class="fill"></div>
+      <ol>
+        <li><div class="y" data-en="15 Dec 2026">15 déc. 2026</div><div class="t" data-en="The Head of State calls for the National Plan">Le Chef de l’État commande le Plan national</div></li>
+        <li class="now"><div class="y" data-en="27 Dec 2026">27 déc. 2026</div><div class="t" data-en="Franceville Forum, first edition">Forum de Franceville, 1re édition</div></li>
+        <li><div class="y" data-en="1 Jan 2029">1er janv. 2029</div><div class="t" data-en="End of raw manganese exports">Fin de l’exportation brute du manganèse</div></li>
+        <li><div class="y">2035</div><div class="t" data-en="An industrial Gabon, at the end of the 2027-2035 Plan">Un Gabon industriel, au terme du Plan 2027-2035</div></li>
+      </ol>
+    </div>
+
+    <div class="shift">
+      <div class="shift-row"><div class="from" data-en="From extraction">De l’extraction</div><div class="arrow"></div><div class="to" data-en="to processing">à la transformation</div><div class="mean" data-en="Plants in Gabon, sector by sector">Des usines au Gabon, filière par filière</div></div>
+      <div class="shift-row"><div class="from" data-en="From rent">De la rente</div><div class="arrow"></div><div class="to" data-en="to industry">à l’industrie</div><div class="mean" data-en="Trades, Gabonese SMEs and local subcontracting">Des métiers, des PME gabonaises et de la sous-traitance locale</div></div>
+      <div class="shift-row"><div class="from" data-en="From Libreville">De Libreville</div><div class="arrow"></div><div class="to" data-en="to the provinces">aux provinces</div><div class="mean" data-en="Franceville, a regional industrial hub">Franceville, pôle industriel régional</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LE FORUM -->
+<section class="sec alt" id="le-forum">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="kicker rv" data-en="The forum">Le forum</div>
+        <h2 class="rv d1" data-en="Turning the wealth beneath our soil into development">Faire de la richesse du sous-sol un facteur de développement</h2>
+      </div>
+    </div>
+    <div class="why">
+      <article class="panel rv">
+        <h3 data-en="Why this forum">Pourquoi ce forum</h3>
+        <p data-en="Gabon has decided to process its minerals at home. This forum is a showcase of that ambition.">Le Gabon a décidé de transformer ses minerais chez lui. Ce forum est une vitrine de cette ambition de faire de la richesse du sous-sol un facteur de développement.</p>
+        <p data-en="The keys to success: energy, rail, skills, financing, markets… The forum puts these subjects on the table, with those who master them.">Les clés pour réussir : l’énergie, le rail, les compétences, le financement, les débouchés… Le forum met ces sujets sur la table, avec ceux qui les maîtrisent intégralement.</p>
+      </article>
+      <article class="panel rv d1">
+        <h3 data-en="Why Franceville">Pourquoi Franceville</h3>
+        <p data-en="Because the province is at the heart of Gabon’s mining industry and processing has already begun there. Manganese is processed in Moanda, and the Bafoula metallurgical complex takes over in Mounana. The school of mining and metallurgy trains young people in the province. For the first time, a forum of this scale is held here, before those who live next to the mines.">Parce que la province est au cœur de l’industrie minière gabonaise et que la transformation y a déjà commencé. Le manganèse est transformé à Moanda, et le complexe métallurgique de Bafoula prend le relais à Mounana. L’école des mines et de la métallurgie forme des jeunes dans la province. Pour la première fois, un forum de cette envergure se tient ici, devant ceux qui vivent à côté des mines et qui attendent les effets de cette décision.</p>
+      </article>
+    </div>
+    <div class="goals">
+      <article class="panel rv">
+        <h3 data-en="What we want to take away">Ce que nous voulons en retirer</h3>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="The keys to local processing that benefits the economy, the province and families">Les clés du succès d’une transformation locale utile à l’économie, à la province et aux familles</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="The experience of leaders who made major decisions and know their effects">L’expérience de dirigeants qui ont pris de grandes décisions et en connaissent les effets</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="Exchanges between companies mining different minerals, and direct contacts with the State and financiers">Des échanges entre entreprises de différents minerais, et des contacts directs avec l’État et les financiers</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="A place for the young people of Haut-Ogooué in the trades to come">Une place pour les jeunes du Haut-Ogooué dans les métiers qui arrivent</span></li>
+        </ul>
+      </article>
+      <article class="panel decl has-fl rv d1">
+        <div class="floaters" aria-hidden="true"><span class="fl" style="--x:90%;--y:10%;--s:34px;--r:12deg;--z:0.6"><img src="assets/mn-4.webp" alt="" decoding="async"></span><span class="fl" style="--x:91%;--y:80%;--s:52px;--r:-10deg;--z:0.8"><img src="assets/mn-5.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:3%;--y:94%;--s:22px;--r:20deg;--z:0.4"><img src="assets/mn-6.webp" alt="" decoding="async"></span></div>
+        <h3 data-en="Expected outcomes">Les résultats attendus</h3>
+        <ol>
+          <li data-en="The Franceville Declaration on industrialization and local processing">La Déclaration de Franceville sur l’industrialisation et la transformation locale</li>
+          <li data-en="Concrete commitments from the State, mining operators and investors">Des engagements concrets de l’État, des opérateurs miniers et des investisseurs</li>
+          <li data-en="A mechanism to follow up on the forum’s recommendations">Un mécanisme pour suivre les recommandations du forum</li>
+        </ol>
+      </article>
+    </div>
+    <div class="aud rv">
+      <strong data-en="Who is it for">À qui s’adresse le forum</strong>
+      <span class="chip" data-en="Mining operators">Opérateurs miniers</span>
+      <span class="chip" data-en="Banks and investors">Banques et investisseurs</span>
+      <span class="chip" data-en="Political and administrative authorities">Autorités politiques et administratives</span>
+      <span class="chip" data-en="Academics">Universitaires</span>
+      <span class="chip" data-en="Training centres">Centres de formation</span>
+      <span class="chip" data-en="Civil society">Société civile</span>
+      <span class="chip" data-en="Young entrepreneurs">Jeunes entrepreneurs</span>
+      <span class="chip" data-en="Technical partners">Partenaires techniques</span>
+      <span class="chip" data-en="Media">Médias</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMME -->
+<section class="sec" id="programme">
+  <div class="wrap prog">
+    <div class="prog-side">
+      <div class="kicker rv" data-en="Programme">Programme</div>
+      <h2 class="rv d1" data-en="Sunday 27 December">Dimanche 27 décembre</h2>
+      <p class="intro rv d2" data-en="Two panels, one afternoon: the keys to local processing, then the political vision and the experience of former Heads of State.">Deux panels, un après-midi : les clés de la transformation locale, puis la vision politique et l’expérience d’anciens Chefs d’État.</p>
+      <div class="note rv d3">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span data-en="Master of ceremonies: Mr. Dalin ETOUMBI FOUARI">Maître de cérémonie : M. Dalin ETOUMBI FOUARI</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4M7 11h10"/></svg><span data-en="Proceedings subtitled live in French and English">Échanges sous-titrés en direct, en français et en anglais</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-en="Detailed timings will be sent to registered participants.">Les horaires détaillés seront communiqués aux participants inscrits.</span></div>
+      </div>
+    </div>
+
+    <ol class="timeline" id="timeline">
+      <span class="prog-fill" id="prog-fill" aria-hidden="true"></span>
+      <li class="tl key rv">
+        <div class="time" data-en="3:00 pm">15 h 00</div>
+        <div class="slot">
+          <span class="tag" data-en="Opening">Ouverture</span>
+          <h3 data-en="Official opening of the first Franceville Forum">Ouverture officielle de la 1re édition du Forum de Franceville</h3>
+          <ul>
+            <li data-en="Welcome address by the Mayor of Franceville, Mr. Fernand JOUMAS known as SALAMBA">Mot de bienvenue du Maire de Franceville, M. Fernand JOUMAS dit SALAMBA</li>
+            <li data-en="Address by the Chair of the organizing committee">Allocution du Président du comité d’organisation</li>
+            <li data-en="Film: The processing of manganese">Film : La transformation du manganèse</li>
+          </ul>
+        </div>
+      </li>
+      <li class="tl rv">
+        <div class="time soft" data-en="then">puis</div>
+        <details class="slot panelx" open>
+          <summary>
+            <div><span class="tag">Panel 1</span><h3 data-en="Processing locally: the keys to success">Transformer localement : les clés du succès</h3></div>
+            <span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="body">
+            <p data-en="A successful plant shows all around it: jobs, shops, families living better. Industrialists, investors and financiers share what worked, what it cost and what still needs preparing, mineral by mineral.">Une usine réussie se voit autour d’elle : des emplois, des commerces, des familles qui vivent mieux. Comment y arriver, au Haut-Ogooué et dans tout le Gabon ? Industriels, investisseurs et financiers partagent ce qui a marché, ce qui a coûté et ce qu’il faut préparer, minerai par minerai.</p>
+            <div class="topics">
+              <span data-en="Energy">Énergie</span><span data-en="Rail, roads, port and industrial zones">Rail, routes, port et zones industrielles</span><span data-en="Regulatory and tax framework">Cadre réglementaire et fiscal</span><span data-en="Financing">Financement</span><span data-en="Training technicians and engineers">Formation des techniciens et des ingénieurs</span><span data-en="SMEs and young people of Haut-Ogooué">Place des PME et des jeunes du Haut-Ogooué</span><span data-en="Markets, from Gabon to CEMAC, Africa and the world">Marchés, du Gabon à la CEMAC, à l’Afrique et au monde</span>
+            </div>
+            <div class="mod"><span class="av">JN</span><span><span data-en="Moderator">Modératrice</span> · <b>Mme Joëlle NDONG</b></span></div>
+          </div>
+        </details>
+      </li>
+      <li class="tl rv">
+        <div class="time soft" data-en="then">puis</div>
+        <div class="slot">
+          <span class="tag" data-en="Interlude">Intermède</span>
+          <h3 data-en="Musical interlude by Lekiele Nde">Intermède musical du groupe Lekiele Nde</h3>
+        </div>
+      </li>
+      <li class="tl rv">
+        <div class="time soft" data-en="then">puis</div>
+        <details class="slot panelx">
+          <summary>
+            <div><span class="tag">Panel 2</span><h3 data-en="Political vision for development: sharing experience">Vision politique pour le développement et partage d’expériences</h3></div>
+            <span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="body">
+            <p data-en="Some decisions change a country’s life for decades. Those who made them tell what they chose, what it cost, what people gained, and what they draw from it for African youth.">Certaines décisions changent la vie d’un pays pour des décennies. Ceux qui les ont prises racontent : ce qu’ils ont choisi, ce que cela a coûté, ce que les populations y ont gagné, et ce qu’ils en retiennent pour la jeunesse africaine.</p>
+            <div class="topics">
+              <span data-en="Gabon by 2035">Le Gabon à l’horizon 2035</span><span data-en="The role of the State">Le rôle de l’État</span><span data-en="Franceville, regional industrial hub">Franceville, pôle industriel régional</span><span data-en="Lessons from Indonesia, Morocco, South Africa, Botswana">Leçons de l’Indonésie, du Maroc, de l’Afrique du Sud, du Botswana</span><span data-en="Lessons from Gabonese industrial projects">Leçons des projets industriels gabonais</span><span data-en="The place of young people">La place des jeunes</span>
+            </div>
+            <div class="mod"><span class="av">PM</span><span><span data-en="Moderator">Modératrice</span> · <b>Mme Patricia Lydie MOUELET</b></span></div>
+          </div>
+        </details>
+      </li>
+      <li class="tl key rv">
+        <div class="time" data-en="5:00 pm">17 h 00</div>
+        <div class="slot">
+          <span class="tag" data-en="Closing">Clôture</span>
+          <h3 data-en="Summary of proceedings and closing of the forum">Synthèse des travaux et clôture du forum</h3>
+          <ul>
+            <li data-en="By the Scientific Committee">Par le Comité scientifique</li>
+            <li>Cocktail</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- INTERVENANTS -->
+<section class="sec alt" id="intervenants">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="kicker rv" data-en="Speakers">Intervenants</div>
+        <h2 class="rv d1" data-en="Leaders who made far-reaching decisions">Des dirigeants qui ont pris de grandes décisions</h2>
+      </div>
+    </div>
+    <div class="speakers">
+      <article class="sp rv">
+        <div class="ph"><span class="flag">Nigeria</span><img src="assets/mark-dore.png" alt=""><span class="ini">OO</span><small data-en="Photo to come">Photo à venir</small></div>
+        <div class="tx">
+          <div class="hon">S.E. M.</div>
+          <h3>Olusegun OBASANJO</h3>
+          <p data-en="Former President of the Federal Republic of Nigeria">Ancien Président de la République fédérale du Nigeria</p>
+        </div>
+      </article>
+      <article class="sp rv d1">
+        <div class="ph"><span class="flag" data-en="Senegal">Sénégal</span><img src="assets/mark-dore.png" alt=""><span class="ini">MS</span><small data-en="Photo to come">Photo à venir</small></div>
+        <div class="tx">
+          <div class="hon">S.E. M.</div>
+          <h3>Macky SALL</h3>
+          <p data-en="Former President of the Republic of Senegal, former Chairperson of the African Union">Ancien Président de la République du Sénégal, ancien président de l’Union africaine</p>
+        </div>
+      </article>
+      <div class="more rv d2">
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p data-en="More speakers will be announced soon.">D’autres intervenants seront annoncés prochainement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTICIPER -->
+<section class="sec" id="participer">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="kicker rv" data-en="Attend">Participer</div>
+        <h2 class="rv d1" data-en="Free admission, accreditation required">Entrée gratuite, accréditation obligatoire</h2>
+        <p class="intro rv d2" data-en="Three registrations, three sets of rules. Choose the one that applies to you.">Trois inscriptions, trois règles. Choisissez celle qui vous correspond.</p>
+      </div>
+    </div>
+    <div class="offers">
+      <article class="offer rv">
+        <div class="o-top"><span class="o-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg></span><span class="o-tag" data-en="By invitation">Sur invitation</span></div>
+        <h3 data-en="Guests and companies">Invités et entreprises</h3>
+        <p data-en="You received an invitation: confirm your attendance. Your participation is final once you receive our confirmation message.">Vous avez reçu une invitation : confirmez votre venue. Votre participation est définitive une fois notre message de confirmation reçu.</p>
+        <ul class="o-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="Accompanying persons listed in the form">Accompagnants à indiquer dans le formulaire</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="Exhibition space for mining companies">Espace d’exposition pour les entreprises minières</span></li></ul>
+        <div class="o-dl"><span data-en="Deadline">Clôture</span><b data-en="Monday 21 December">Lundi 21 décembre</b></div>
+        <button type="button" class="btn btn-navy o-btn" data-go="invites"><span data-en="Confirm my attendance">Confirmer ma participation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+      <article class="offer feat has-fl rv d1">
+        <div class="floaters" aria-hidden="true"><span class="fl" style="--x:90%;--y:40%;--s:30px;--r:-14deg;--z:0.6"><img src="assets/mn-1.webp" alt="" decoding="async"></span><span class="fl" style="--x:87%;--y:72%;--s:48px;--r:10deg;--z:0.8"><img src="assets/mn-2.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:4%;--y:96%;--s:22px;--r:24deg;--z:0.4"><img src="assets/mn-3.webp" alt="" decoding="async"></span></div>
+        <div class="o-top"><span class="o-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v3a3 3 0 0 0 0 6v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a3 3 0 0 0 0-6Z"/><path d="M14 5v14" stroke-dasharray="2 2.5"/></svg></span><span class="o-tag" data-en="Limited seats">Places limitées</span></div>
+        <h3 data-en="Public">Public</h3>
+        <p data-en="A few seats are open to the public, and admission is free. Don’t wait until the last days to register.">Quelques places sont réservées au public, et l’entrée est gratuite. N’attendez pas les derniers jours pour vous inscrire.</p>
+        <ul class="o-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="One request per person">Une demande par personne</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="Badge and ID at the entrance">Badge et pièce d’identité à l’entrée</span></li></ul>
+        <div class="o-dl"><span data-en="Deadline">Clôture</span><b data-en="Thursday 24 December, 11:59 pm">Jeudi 24 décembre, 23 h 59</b></div>
+        <button type="button" class="btn btn-gold o-btn" data-go="public"><span data-en="Reserve my seat">Je réserve ma place</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+      <article class="offer rv d2">
+        <div class="o-top"><span class="o-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.5"/></svg></span><span class="o-tag" data-en="Accreditation">Accréditation</span></div>
+        <h3 data-en="Press">Presse</h3>
+        <p data-en="Journalists, photographers and television crews must be accredited to cover the forum.">Journalistes, photographes et équipes de télévision doivent être accrédités pour couvrir le forum.</p>
+        <ul class="o-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="Copy of your press card">Copie de la carte de presse</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-en="List of equipment">Liste du matériel</span></li></ul>
+        <div class="o-dl"><span data-en="Deadline">Clôture</span><b data-en="Thursday 24 December, 11:59 pm">Jeudi 24 décembre, 23 h 59</b></div>
+        <button type="button" class="btn btn-navy o-btn" data-go="presse"><span data-en="Request press accreditation">Demander une accréditation presse</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+    </div>
+    <p class="sample" data-en="Mock-up: forms are not sent.">Maquette : les formulaires ne sont pas envoyés.</p>
+  </div>
+</section>
+
+<!-- PARTENAIRES + PRESSE -->
+<section class="sec alt" id="partenaires">
+  <div class="wrap duo">
+    <article class="panel rv">
+      <div class="kicker" data-en="Partners">Partenaires</div>
+      <h3 data-en="Thank you to our partners">Merci à nos partenaires</h3>
+      <p data-en="The Franceville Forum exists thanks to the companies and institutions that chose to support it. Thank you to them.">Le Forum de Franceville existe grâce aux entreprises et aux institutions qui ont choisi de le soutenir. Merci à elles.</p>
+      <a class="btn btn-navy" href="mailto:info@forumdefranceville.com?subject=Devenir%20partenaire" data-en="Become a partner">Devenir partenaire</a>
+      <p class="mailnote">info@forumdefranceville.com</p>
+    </article>
+    <article class="panel press has-fl rv d1" id="presse">
+        <div class="floaters" aria-hidden="true"><span class="fl" style="--x:88%;--y:14%;--s:40px;--r:16deg;--z:0.7"><img src="assets/mn-4.webp" alt="" decoding="async"></span><span class="fl" style="--x:70%;--y:90%;--s:26px;--r:-20deg;--z:0.5"><img src="assets/mn-5.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:4%;--y:10%;--s:18px;--r:8deg;--z:0.4"><img src="assets/mn-6.webp" alt="" decoding="async"></span></div>
+      <div class="kicker" data-en="Press">Presse</div>
+      <h3 data-en="Covering the forum">Couvrir le forum</h3>
+      <p data-en="Journalists, photographers and television crews must be accredited, with a copy of their press card and the list of their equipment.">Journalistes, photographes et équipes de télévision doivent être accrédités, avec une copie de leur carte de presse et la liste de leur matériel.</p>
+      <span class="deadline"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-en="By Thursday 24 December 2026">Avant le jeudi 24 décembre 2026</span></span>
+      <a class="btn btn-gold" href="#participer" data-go="presse" data-en="Request press accreditation">Demander une accréditation presse</a>
+    </article>
+  </div>
+</section>
+
+<!-- J'Y SERAI -->
+<section class="sec frame-sec has-fl" id="jyserai">
+  <div class="floaters" aria-hidden="true"><span class="fl" style="--x:94%;--y:8%;--s:58px;--r:-10deg;--z:1.2"><img src="assets/mn-1.webp" alt="" decoding="async"></span><span class="fl" style="--x:3%;--y:22%;--s:34px;--r:16deg;--z:0.9"><img src="assets/mn-2.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:46%;--y:96%;--s:30px;--r:-6deg;--z:0.8"><img src="assets/mn-3.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:96%;--y:62%;--s:26px;--r:22deg;--z:0.9"><img src="assets/mn-4.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:2%;--y:80%;--s:44px;--r:12deg;--z:1"><img src="assets/mn-5.webp" alt="" decoding="async"></span><span class="fl soft hm" style="--x:58%;--y:4%;--s:18px;--r:-26deg;--z:0.6"><img src="assets/mn-6.webp" alt="" decoding="async"></span></div>
+  <div class="wrap frame-grid">
+    <div>
+      <div class="kicker rv" data-en="I’ll be there!">J’y serai !</div>
+      <h2 class="rv d1" data-en="Spread the word">Dites-le autour de vous</h2>
+      <p class="intro rv d2" data-en="Add your photo to the Franceville Forum frame, download it and share it on your networks. Your photo stays on your device: the site does not store it.">Ajoutez votre photo au cadre du Forum de Franceville, téléchargez-la et partagez-la sur vos réseaux. Votre photo reste sur votre appareil : le site ne l’enregistre pas.</p>
+      <div class="ctrl rv d3">
+        <div><span class="lbl" data-en="Frame">Cadre</span>
+          <div class="toggle" role="group" aria-label="Cadre"><button type="button" id="mdl-serai" aria-pressed="true" data-en="I’ll be there! · before">J’y serai ! · avant</button><button type="button" id="mdl-etais" aria-pressed="false" data-en="I was there! <small class='soon'>to post after</small>">J’y étais ! <small class="soon">à publier après</small></button></div></div>
+        <div><span class="lbl" data-en="Format">Format</span>
+          <div class="toggle" role="group" aria-label="Format"><button type="button" id="fmt-sq" aria-pressed="true" data-en="Square · post">Carré · publication</button><button type="button" id="fmt-vt" aria-pressed="false" data-en="Vertical · status">Vertical · statut</button></div></div>
+        <div><label class="lbl" for="zoom" data-en="Zoom">Zoom</label><input type="range" id="zoom" min="1" max="3" step="0.01" value="1" disabled></div>
+        <div class="fbtns">
+          <label class="btn btn-gold" for="photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg><span data-en="Choose my photo">Choisir ma photo</span></label>
+          <input type="file" id="photo" accept="image/*" hidden>
+          <button type="button" class="btn btn-ghost-light" id="dl" disabled data-en="Download">Télécharger</button>
+          <button type="button" class="btn btn-ghost-light" id="share" disabled data-en="Share">Partager</button>
+        </div>
+        <div class="social">
+          <span data-en="Post on">Publier sur</span>
+          <a class="soc" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fforumdefranceville.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3Z"/></svg>Facebook</a>
+          <a class="soc" href="https://wa.me/?text=J%E2%80%99y%20serai%20!%20Forum%20de%20Franceville%2C%2027%20d%C3%A9cembre%202026.%20Inscriptions%20%3A%20https%3A%2F%2Fforumdefranceville.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z"/><path d="M9 8.5c.3 2.8 3.2 5.9 6.5 6.5l1-1.5-2-1-1 .8c-1-.5-1.9-1.4-2.4-2.4l.8-1-1-2Z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
+          <a class="soc" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fforumdefranceville.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 9h3v10H5zM6.5 4.5a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4ZM10 9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3 0 3.7 1.9 3.7 4.5V19h-3v-5c0-1.2 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5V19h-3Z"/></svg>LinkedIn</a>
+        </div>
+        <p class="fmsg" id="fmsg" aria-live="polite"></p>
+        <p class="disclaim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-en="This visual is not an accreditation.">Ce visuel ne vaut pas accréditation.</span></p>
+      </div>
+    </div>
+    <div class="stage rv d1">
+      <canvas id="frame" width="1080" height="1080" aria-label="Aperçu du cadre J’y serai !"></canvas>
+      <div hidden>
+        <img id="fr-serai-sq" src="assets/cadre-serai-carre.webp" alt=""><img id="fr-serai-vt" src="assets/cadre-serai-vertical.webp" alt="">
+        <img id="fr-etais-sq" src="assets/cadre-etais-carre.webp" alt=""><img id="fr-etais-vt" src="assets/cadre-etais-vertical.webp" alt="">
+        <img id="fr-demo" src="assets/exemple-photo.jpg" alt="">
+      </div>
+      <span class="hint2" data-en="Drag the photo to position it">Faites glisser la photo pour la placer</span>
+    </div>
+  </div>
+</section>
+
+<!-- INFOS PRATIQUES -->
+<section class="sec" id="infos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="kicker rv" data-en="Practical information">Infos pratiques</div>
+        <h2 class="rv d1" data-en="Getting ready for 27 December">Préparer votre venue le 27 décembre</h2>
+      </div>
+    </div>
+    <div class="infos rv">
+      <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><h3 data-en="Venue">Lieu</h3><p data-en="Marcel Sandoungout conference hall, Franceville, Haut-Ogooué province">Salle de conférence Marcel Sandoungout, Franceville, province du Haut-Ogooué</p></div></div>
+      <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 16l20-8-3-2-6 2-6-4-2 1 4 5-4 2-2-1-1 1 3 3z"/></svg></span><div><h3 data-en="Getting there">Venir</h3><p data-en="By air, Mvengué airport. By train, from Libreville (Owendo station).">Par avion, aéroport de Mvengué. Par le train, depuis Libreville (gare d’Owendo).</p></div></div>
+      <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 3-3 7-7 9"/><path d="M13 21l4-10 4 10M14.5 17.5h5"/></svg></span><div><h3 data-en="Languages">Langues</h3><p data-en="French and English, live subtitles">Français et anglais, sous-titrage en direct</p></div></div>
+      <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 17c1-2 2.4-3 4-3s3 1 4 3"/></svg></span><div><h3 data-en="Access">Accès</h3><p data-en="Badge and ID">Badge et pièce d’identité</p></div></div>
+      <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span><div><h3 data-en="Health">Santé</h3><p data-en="A first-aid post is available on site">Un poste de secours est prévu sur place</p></div></div>
+      <div class="info"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><h3>Contact</h3><p>066 10 18 18<br>info@forumdefranceville.com</p></div></div>
+    </div>
+
+    <div class="poster rv">
+      <a class="poster-img" href="assets/affiche-forum-de-franceville.jpg" target="_blank" rel="noopener"><img src="assets/affiche-apercu.jpg" alt="Affiche officielle du Forum de Franceville" width="760" height="1078" loading="lazy"></a>
+      <div>
+        <div class="kicker" data-en="Official poster">L’affiche officielle</div>
+        <h3 data-en="Share the forum poster">Partagez l’affiche du forum</h3>
+        <p data-en="Print it, put it up or send it to your contacts: it shows the theme, the date and the venue of the forum.">Imprimez-la, affichez-la ou envoyez-la à vos contacts : elle reprend le thème, la date et le lieu du forum.</p>
+        <ul class="poster-facts">
+          <li><b data-en="Date">Date</b><span data-en="Sunday 27 December 2026">Dimanche 27 décembre 2026</span></li>
+          <li><b data-en="Venue">Lieu</b><span>Salle Marcel Sandoungout, Franceville</span></li>
+          <li><b data-en="Theme">Thème</b><span data-en="Mining: industrializing and processing locally">Mines : industrialiser et transformer localement</span></li>
+        </ul>
+        <div class="poster-b">
+          <a class="btn btn-navy" href="assets/affiche-forum-de-franceville.jpg" download="Affiche-Forum-de-Franceville.jpg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span data-en="Download the poster">Télécharger l’affiche</span></a>
+          <a class="poster-see" href="assets/affiche-forum-de-franceville.jpg" target="_blank" rel="noopener" data-en="View full size">Voir en grand</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div><div class="kicker rv">FAQ</div><h3 class="rv d1" data-en="Frequently asked questions">Questions fréquentes</h3></div>
+      <div class="rv d1">
+        <details class="qa"><summary><span data-en="Is admission open to all?">L’entrée est-elle libre ?</span><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></summary><p data-en="No. You need a confirmed invitation or an accreditation. A few seats are reserved for the public, in limited number: register quickly.">Non. Il faut une invitation confirmée ou une accréditation. Quelques places sont réservées au public, en nombre limité : inscrivez-vous vite.</p></details>
+        <details class="qa"><summary><span data-en="Is there a fee?">La participation est-elle payante ?</span><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></summary><p data-en="No. The forum is free, for guests and accredited members of the public alike.">Non. Le forum est gratuit, pour les invités comme pour le public accrédité.</p></details>
+        <details class="qa"><summary><span data-en="Can I bring someone?">Puis-je venir accompagné ?</span><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></summary><p data-en="Guests can, if their companions are listed in the confirmation and accepted by the committee. For the public, each person requests their own accreditation.">Les invités, oui, si leurs accompagnants figurent dans la confirmation et que le comité les a acceptés. Pour le public, chaque personne demande sa propre accréditation.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="has-fl">
+  <div class="floaters" aria-hidden="true"><span class="fl" style="--x:93%;--y:14%;--s:46px;--r:10deg;--z:1"><img src="assets/mn-1.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:4%;--y:28%;--s:26px;--r:-14deg;--z:0.8"><img src="assets/mn-2.webp" alt="" decoding="async"></span><span class="fl soft hm" style="--x:52%;--y:8%;--s:16px;--r:20deg;--z:0.6"><img src="assets/mn-3.webp" alt="" decoding="async"></span><span class="fl soft" style="--x:70%;--y:88%;--s:30px;--r:-8deg;--z:0.9"><img src="assets/mn-4.webp" alt="" decoding="async"></span><span class="fl" style="--x:97%;--y:70%;--s:20px;--r:16deg;--z:0.7"><img src="assets/mn-5.webp" alt="" decoding="async"></span></div>
+  <div class="wrap">
+    <div class="fgrid2">
+      <div>
+        <img class="logo" src="assets/logo-bleu.png" alt="Forum de Franceville">
+        <p class="cta-final" data-en="See you in Franceville on 27 December.">Rendez-vous à Franceville le 27 décembre.</p>
+        <a class="btn btn-gold" href="#participer" data-go="choose" data-en="Register">Je m’inscris</a>
+      </div>
+      <div>
+        <h4 data-en="Organizing committee">Comité d’organisation</h4>
+        <ul>
+          <li><a href="tel:+241066101818">066 10 18 18</a></li>
+          <li><a href="mailto:info@forumdefranceville.com">info@forumdefranceville.com</a></li>
+          <li>forumdefranceville.com</li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="The site">Le site</h4>
+        <ul>
+          <li><a href="#programme" data-en="Programme">Programme</a></li>
+          <li><a href="#participer" data-en="Attend">Participer</a></li>
+          <li><a href="#infos" data-en="Practical information">Infos pratiques</a></li>
+          <li><a href="#confidentialite" data-en="Personal data">Données personnelles</a></li>
+          <li><a href="#confidentialite" data-en="Legal notice">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="privacy" id="confidentialite" data-en="<b>Personal data:</b> information sent through the forms is used solely to organize the forum: invitations, badges, reception and security. You may ask to view, correct or delete it at info@forumdefranceville.com."><b>Données personnelles :</b> les informations transmises par formulaire servent uniquement à organiser le forum : invitations, badges, accueil et sécurité. Vous pouvez demander à les consulter, les corriger ou les supprimer à info@forumdefranceville.com.</p>
+    <div class="legal">
+      <span data-en="© 2026 Organizing Committee of the Franceville Forum">© 2026 Comité d’organisation du Forum de Franceville</span>
+      <span data-en="Franceville · Haut-Ogooué · Gabon">Franceville · Haut-Ogooué · Gabon</span>
+    </div>
+  </div>
+</footer>
+
+<dialog id="reg" aria-labelledby="reg-title">
+  <div class="dlg">
+    <div class="dlg-head">
+      <button type="button" class="dlg-icon" id="reg-back" aria-label="Retour" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <div class="dlg-t"><span class="dlg-k" id="reg-k">Inscription</span><h2 id="reg-title">Choisissez votre inscription</h2></div>
+      <button type="button" class="dlg-icon" id="reg-close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="dlg-body" id="reg-body">
+    <div class="choose" id="p-choose">
+      <button type="button" class="opt" data-pick="invites"><span class="o-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg></span><span class="opt-tx"><b data-en="Guests and companies">Invités et entreprises</b><small data-en="You received an invitation · closes 21 December">Vous avez reçu une invitation · clôture le 21 décembre</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button type="button" class="opt" data-pick="public"><span class="o-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v3a3 3 0 0 0 0 6v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a3 3 0 0 0 0-6Z"/><path d="M14 5v14" stroke-dasharray="2 2.5"/></svg></span><span class="opt-tx"><b data-en="Public">Public</b><small data-en="Limited seats, free admission · closes 24 December">Places limitées, entrée gratuite · clôture le 24 décembre</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button type="button" class="opt" data-pick="presse"><span class="o-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.5"/></svg></span><span class="opt-tx"><b data-en="Press">Presse</b><small data-en="Journalists, photographers, TV crews · closes 24 December">Journalistes, photographes, équipes TV · clôture le 24 décembre</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      <p class="choose-note" data-en="Admission is free, accreditation is required.">L’entrée est gratuite, l’accréditation est obligatoire.</p>
+    </div>
+    <div class="fpanel" id="p-invites" hidden>
+      <div class="fintro"><p data-en="Participation is free. Confirm your attendance by Monday 21 December 2026. Your participation is final once you receive our confirmation message.">La participation au forum est gratuite. Confirmez votre venue au plus tard le lundi 21 décembre 2026. Votre participation est définitive une fois notre message de confirmation reçu.</p><div class="callout" data-en="<b>Mining companies</b>, whatever mineral you mine, an exhibition space is open to you to present your minerals and products. Mention it in the form."><b>Entreprises minières</b>, quel que soit le minerai que vous exploitez, un espace d’exposition vous est ouvert pour présenter vos minerais et vos produits. Signalez-le dans le formulaire.</div></div>
+      <form class="reg" id="f-invites" novalidate>
+        <div class="fbody">
+          <div class="fgrid">
+            <div class="field"><span class="lbl" data-en="Title">Civilité</span>
+              <div class="seg"><label><input type="radio" name="civ" id="i-civ-m" value="M." required><span>M.</span></label><label><input type="radio" name="civ" id="i-civ-mme" value="Mme"><span>Mme</span></label></div>
+              <span class="err" data-en="Please choose a title.">Choisissez une civilité.</span></div>
+            <div class="field"><label for="i-pays" data-en="Country">Pays</label><input id="i-pays" name="pays" autocomplete="country-name" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="i-nom" data-en="Last name">Nom</label><input id="i-nom" name="nom" autocomplete="family-name" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="i-prenom" data-en="First name">Prénom</label><input id="i-prenom" name="prenom" autocomplete="given-name" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="i-fonction" data-en="Position">Fonction</label><input id="i-fonction" name="fonction" autocomplete="organization-title" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="i-org" data-en="Organization">Organisation</label><input id="i-org" name="org" autocomplete="organization" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="i-tel" data-en="Phone">Téléphone</label><input id="i-tel" name="tel" type="tel" autocomplete="tel" placeholder="+241 …" required><span class="err" data-en="Enter a valid phone number.">Indiquez un numéro valide.</span></div>
+            <div class="field"><label for="i-mail" data-en="Email">Courriel</label><input id="i-mail" name="mail" type="email" autocomplete="email" required><span class="err" data-en="Enter a valid email address.">Indiquez une adresse valide.</span></div>
+            <div class="field full"><span class="lbl" data-en="Accompanying persons <i>(names and positions)</i>">Accompagnants <i>(noms et fonctions)</i></span>
+              <div class="comp" id="comp"></div>
+              <button type="button" class="add" id="add-comp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span data-en="Add an accompanying person">Ajouter un accompagnant</span></button>
+            </div>
+            <div class="field"><span class="lbl" data-en="Language">Langue</span>
+              <div class="seg"><label><input type="radio" name="langue" id="i-l-fr" value="fr" checked><span>Français</span></label><label><input type="radio" name="langue" id="i-l-en" value="en"><span>English</span></label></div></div>
+            <div class="field"><span class="lbl" data-en="Exhibition space request">Demande d’espace d’exposition</span>
+              <div class="seg"><label><input type="radio" name="expo" id="i-x-oui" value="oui"><span data-en="Yes">Oui</span></label><label><input type="radio" name="expo" id="i-x-non" value="non" checked><span data-en="No">Non</span></label></div></div>
+            <div class="field full"><label for="i-acc" data-en="Accessibility needs <i>(optional)</i>">Besoin d’accessibilité <i>(facultatif)</i></label><textarea id="i-acc" name="acc" rows="2"></textarea></div>
+            <label class="consent full"><input type="checkbox" id="i-ok" required><span data-en="I agree that my information is used solely to organize the forum (invitations, badges, reception and security).">J’accepte que mes informations servent uniquement à organiser le forum (invitations, badges, accueil et sécurité).</span></label>
+          </div>
+          <div class="fsubmit">
+            <small data-en="Deadline: Monday 21 December 2026.">Clôture : lundi 21 décembre 2026.</small>
+            <button class="btn btn-navy" type="submit"><span data-en="Confirm my attendance">Confirmer ma participation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="done" role="status">
+          <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3 data-en="Thank you">Merci</h3>
+          <p data-en="Your confirmation has been received. The organizing committee will reply by email. For any emergency: +241 66 10 18 18.">Votre confirmation nous est bien parvenue. Le comité d’organisation vous répondra par courriel. Pour toute urgence : 066 10 18 18.</p>
+          <button type="button" class="btn btn-line again" data-en="New request">Nouvelle demande</button>
+        </div>
+      </form>
+    </div>
+    <div class="fpanel" id="p-public" hidden>
+      <div class="fintro"><p data-en="On 27 December, you can be there. Former Heads of State, industrialists and financiers come to Franceville to talk about the future of our minerals and the jobs they can create.">Le 27 décembre, vous pouvez y être. D’anciens Chefs d’État, des industriels et des financiers viennent parler, à Franceville, de l’avenir de nos minerais et des métiers qu’ils peuvent créer.</p><ol class="steps">
+          <li data-en="Fill in the form by Thursday 24 December 2026.">Remplissez le formulaire au plus tard le jeudi 24 décembre 2026.</li>
+          <li data-en="The committee reviews requests, within the limit of available seats.">Le comité examine les demandes, dans la limite des places disponibles.</li>
+          <li data-en="If your request is accepted, you receive an email with the place and time to collect your badge.">Si votre demande est retenue, vous recevez un courriel avec le lieu et l’heure de retrait de votre badge.</li>
+          <li data-en="On 27 December, show your badge and ID at the entrance.">Le 27 décembre, présentez votre badge et votre pièce d’identité à l’entrée.</li>
+        </ol><div class="callout" data-en="<b>Accreditation is personal.</b> Each person fills in their own request. No one will enter without a badge."><b>L’accréditation est personnelle.</b> Chaque personne remplit sa propre demande. Personne n’entrera sans badge.</div></div>
+      <form class="reg" id="f-public" novalidate>
+        <div class="fbody">
+          <div class="fgrid">
+            <div class="field full"><span class="lbl" data-en="Title">Civilité</span>
+              <div class="seg"><label><input type="radio" name="civ" id="p-civ-m" value="M." required><span>M.</span></label><label><input type="radio" name="civ" id="p-civ-mme" value="Mme"><span>Mme</span></label></div>
+              <span class="err" data-en="Please choose a title.">Choisissez une civilité.</span></div>
+            <div class="field"><label for="p-nom" data-en="Last name <i>(as on your ID)</i>">Nom <i>(comme sur la pièce d’identité)</i></label><input id="p-nom" name="nom" autocomplete="family-name" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="p-prenom" data-en="First name <i>(as on your ID)</i>">Prénom <i>(comme sur la pièce d’identité)</i></label><input id="p-prenom" name="prenom" autocomplete="given-name" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="p-naiss" data-en="Date of birth">Date de naissance</label><input id="p-naiss" name="naiss" type="date" autocomplete="bday" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="p-ville" data-en="City">Ville</label><input id="p-ville" name="ville" autocomplete="address-level2" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field full"><label for="p-prof" data-en="Occupation or institution">Profession ou établissement</label><input id="p-prof" name="prof" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="p-tel" data-en="Phone">Téléphone</label><input id="p-tel" name="tel" type="tel" autocomplete="tel" placeholder="+241 …" required><span class="err" data-en="Enter a valid phone number.">Indiquez un numéro valide.</span></div>
+            <div class="field"><label for="p-mail" data-en="Email">Courriel</label><input id="p-mail" name="mail" type="email" autocomplete="email" required><span class="err" data-en="Enter a valid email address.">Indiquez une adresse valide.</span></div>
+            <div class="field full"><label for="p-motif" data-en="Why do you want to attend? <i>(one sentence)</i>">Motif <i>(en une phrase)</i></label><input id="p-motif" name="motif" maxlength="180" required><span class="hint" id="p-motif-n">0 / 180</span><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><span class="lbl" data-en="Language">Langue</span>
+              <div class="seg"><label><input type="radio" name="langue" id="p-l-fr" value="fr" checked><span>Français</span></label><label><input type="radio" name="langue" id="p-l-en" value="en"><span>English</span></label></div></div>
+            <div class="field"><label for="p-acc" data-en="Accessibility needs <i>(optional)</i>">Besoin d’accessibilité <i>(facultatif)</i></label><input id="p-acc" name="acc"></div>
+            <label class="consent full"><input type="checkbox" id="p-ok" required><span data-en="I agree that my information is used solely to organize the forum (invitations, badges, reception and security).">J’accepte que mes informations servent uniquement à organiser le forum (invitations, badges, accueil et sécurité).</span></label>
+          </div>
+          <div class="fsubmit">
+            <small data-en="Places are limited: don’t wait until the last days to register.">Le nombre de places est limité : n’attendez pas les derniers jours pour vous inscrire.</small>
+            <button class="btn btn-gold" type="submit"><span data-en="Reserve my seat">Je réserve ma place</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="done" role="status">
+          <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3 data-en="Thank you, your request is registered">Merci, votre demande est enregistrée</h3>
+          <p data-en="It is not yet an accreditation: wait for our reply before travelling.">Elle ne vaut pas encore accréditation : attendez notre réponse avant de vous déplacer.</p>
+          <button type="button" class="btn btn-line again" data-en="Back to the form">Revenir au formulaire</button>
+        </div>
+      </form>
+    </div>
+    <div class="fpanel" id="p-presse" hidden>
+      <div class="fintro"><p data-en="Journalists, photographers and television crews must be accredited. Send your request by Thursday 24 December 2026, with a copy of your press card and the list of your equipment.">Journalistes, photographes et équipes de télévision doivent être accrédités. Envoyez votre demande au plus tard le jeudi 24 décembre 2026, avec une copie de votre carte de presse et la liste de votre matériel.</p></div>
+      <form class="reg" id="f-presse" novalidate>
+        <div class="fbody">
+          <div class="fgrid">
+            <div class="field"><label for="m-nom" data-en="Last name">Nom</label><input id="m-nom" name="nom" autocomplete="family-name" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="m-prenom" data-en="First name">Prénom</label><input id="m-prenom" name="prenom" autocomplete="given-name" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="m-media" data-en="Media outlet">Média</label><input id="m-media" name="media" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="m-fonction" data-en="Position">Fonction</label><input id="m-fonction" name="fonction" placeholder="Journaliste, photographe, cadreur…" required><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <div class="field"><label for="m-tel" data-en="Phone">Téléphone</label><input id="m-tel" name="tel" type="tel" autocomplete="tel" placeholder="+241 …" required><span class="err" data-en="Enter a valid phone number.">Indiquez un numéro valide.</span></div>
+            <div class="field"><label for="m-mail" data-en="Email">Courriel</label><input id="m-mail" name="mail" type="email" autocomplete="email" required><span class="err" data-en="Enter a valid email address.">Indiquez une adresse valide.</span></div>
+            <div class="field full"><span class="lbl" data-en="Copy of your press card">Copie de la carte de presse</span>
+              <div class="drop"><input type="file" id="m-carte" accept="image/*,.pdf" required aria-label="Copie de la carte de presse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span class="fn" id="m-carte-n" data-en="<b>Choose a file</b> or drop it here · JPG, PNG or PDF"><b>Choisir un fichier</b> ou le déposer ici · JPG, PNG ou PDF</span></div>
+              <span class="err" data-en="Please add your press card.">Ajoutez votre carte de presse.</span></div>
+            <div class="field full"><label for="m-mat" data-en="List of equipment">Liste du matériel</label><textarea id="m-mat" name="mat" rows="3" placeholder="Ex. : 1 caméra, 1 trépied, 2 micros" required></textarea><span class="err" data-en="Required field.">Champ obligatoire.</span></div>
+            <label class="consent full"><input type="checkbox" id="m-ok" required><span data-en="I agree that my information is used solely to organize the forum (invitations, badges, reception and security).">J’accepte que mes informations servent uniquement à organiser le forum (invitations, badges, accueil et sécurité).</span></label>
+          </div>
+          <div class="fsubmit">
+            <small data-en="Deadline: Thursday 24 December 2026, 11:59 pm (Libreville time).">Clôture : jeudi 24 décembre 2026, 23 h 59 (heure de Libreville).</small>
+            <button class="btn btn-navy" type="submit"><span data-en="Request press accreditation">Demander une accréditation presse</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="done" role="status">
+          <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3 data-en="Thank you, your request is registered">Merci, votre demande est enregistrée</h3>
+          <p data-en="The organizing committee will reply by email. Your accreditation is valid only once confirmed.">Le comité d’organisation vous répondra par courriel. Votre accréditation n’est valable qu’après confirmation.</p>
+          <button type="button" class="btn btn-line again" data-en="Back to the form">Revenir au formulaire</button>
+        </div>
+      </form>
+    </div>
+    </div>
+  </div>
+</dialog>
+
+<div class="fab" id="fab"><a class="btn btn-gold" href="#participer" data-go="choose" data-en="Register">Je m’inscris</a></div>
+
+<aside class="nudge" id="nudge" aria-labelledby="nudge-t" hidden>
+  <button type="button" class="nudge-x" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <img src="assets/mark-dore.png" alt="">
+  <div>
+    <b id="nudge-t" data-en="Register for the Franceville Forum">Inscrivez-vous au Forum de Franceville</b>
+    <p data-en="Free admission, limited seats. Accreditation is required.">Entrée gratuite, places limitées. L’accréditation est obligatoire.</p>
+    <div class="nudge-b"><button type="button" class="btn btn-gold" data-go="choose" data-en="Register">Je m’inscris</button><button type="button" class="nudge-later" data-en="Later">Plus tard</button></div>
+  </div>
+</aside>
+<div class="mock" data-en="Mock-up · for approval">Maquette · pour validation</div>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+
+/* Titres mot par mot */
+const splitWords=el=>{
+  if(el.querySelector('.w'))return;
+  let i=0;
+  const walk=n=>[...n.childNodes].forEach(c=>{
+    if(c.nodeType===3){
+      const frag=document.createDocumentFragment();
+      c.textContent.split(/(\s+)/).forEach(p=>{
+        if(!p)return;
+        if(/^\s+$/.test(p)){frag.append(p);return}
+        const w=document.createElement('span');w.className='w';
+        const k=document.createElement('span');k.className='wi';k.style.setProperty('--i',i++);k.textContent=p;
+        w.append(k);frag.append(w);
+      });
+      c.replaceWith(frag);
+    }else if(c.nodeType===1)walk(c);
+  });
+  walk(el);el.classList.add('split');
+};
+const splitAll=()=>$$('.hero h1, h2.rv, .faq h3.rv').forEach(splitWords);
+splitAll();
+
+/* Intro du logo */
+const intro=$('#intro');
+let introSeen=false;try{introSeen=sessionStorage.getItem('ff-intro')==='1'}catch(e){}
+const startHero=()=>{document.body.classList.remove('intro-on');$('.hero h1').classList.add('in')};
+if(introSeen||matchMedia('(prefers-reduced-motion: reduce)').matches){intro.remove();startHero()}
+else setTimeout(()=>{intro.classList.add('out');startHero();try{sessionStorage.setItem('ff-intro','1')}catch(e){}setTimeout(()=>intro.remove(),1100)},1750);
+
+/* Minerais : mouvements aléatoires + parallaxe au défilement */
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rnd=(a,b)=>a+Math.random()*(b-a);
+if(!calm&&Element.prototype.animate){
+  $$('.fl img').forEach(sv=>{
+    const r0=parseFloat(sv.parentElement.style.getPropertyValue('--r'))||0;
+    const amp=rnd(16,38), steps=5, kf=[];
+    for(let i=0;i<steps;i++)kf.push({transform:`translate(${i?rnd(-amp,amp).toFixed(1):0}px,${i?rnd(-amp,amp).toFixed(1):0}px) rotate(${(r0+(i?rnd(-28,28):0)).toFixed(1)}deg)`,easing:'cubic-bezier(.45,0,.55,1)'});
+    kf.push({...kf[0]});
+    sv.style.animation='none';
+    sv.animate(kf,{duration:rnd(14000,28000),iterations:Infinity,delay:-rnd(0,14000)});
+  });
+  const fls=$$('.floaters');let tick=false;
+  const onScroll=()=>{tick=false;fls.forEach(f=>{const r=f.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;f.style.setProperty('--sy',(r.top*-.12*Math.min(1,r.height/700)).toFixed(1)+'px')})};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+}
+
+/* Parallaxe des minerais */
+if(matchMedia('(pointer:fine)').matches){
+  const hf=$('#hero-fl'),hero=$('.hero');
+  hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();hf.style.setProperty('--px',((e.clientX-r.left)/r.width-.5)*-28+'px');hf.style.setProperty('--py',((e.clientY-r.top)/r.height-.5)*-20+'px')});
+  hero.addEventListener('pointerleave',()=>{hf.style.setProperty('--px','0px');hf.style.setProperty('--py','0px')});
+}
+
+/* Langue */
+let lang='fr';
+const setLang=l=>{
+  lang=l;document.documentElement.lang=l;
+  $$('[data-en]').forEach(el=>{
+    if(el.dataset.fr===undefined)el.dataset.fr=el.innerHTML;
+    el.innerHTML=l==='en'?el.dataset.en:el.dataset.fr;
+  });
+  $('#lang-fr').setAttribute('aria-pressed',l==='fr');
+  $('#lang-en').setAttribute('aria-pressed',l==='en');
+  try{localStorage.setItem('ff-lang',l)}catch(e){}
+  drawFrame();setTitle();splitAll();try{syncBtns()}catch(e){}
+};
+$('#lang-fr').addEventListener('click',()=>setLang('fr'));
+$('#lang-en').addEventListener('click',()=>setLang('en'));
+
+/* Menu mobile */
+const menuBtn=$('#menu-btn');
+const toggleMenu=open=>{document.body.classList.toggle('menu-open',open);menuBtn.setAttribute('aria-expanded',open);$('#drawer').setAttribute('aria-hidden',!open)};
+menuBtn.addEventListener('click',()=>toggleMenu(!document.body.classList.contains('menu-open')));
+$$('#drawer a').forEach(a=>a.addEventListener('click',()=>toggleMenu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false)});
+$$('.drawer a.lnk').forEach((a,i)=>a.style.transitionDelay=(.04*i)+'s');
+
+/* En-tête, progression, scrollspy, bouton flottant, frise */
+const header=$('header'),prog=$('#progress'),fab=$('#fab');
+const links=$$('nav.main a');
+const ids=['accueil','forum','le-forum','programme','intervenants','participer','partenaires','presse','infos','jyserai'];
+const map={'le-forum':'forum','vision':'forum'};
+const tl=$('#timeline'),fill=$('#prog-fill');
+const onScroll=()=>{
+  const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  header.classList.toggle('scrolled',y>10);
+  prog.style.width=(h>0?y/h*100:0)+'%';
+  const part=$('#participer').getBoundingClientRect();
+  fab.classList.toggle('show',y>innerHeight*.8&&!(part.top<innerHeight&&part.bottom>0));
+  let cur='accueil';
+  for(const id of ids){const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<innerHeight*.35)cur=map[id]||id}
+  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
+  const r=tl.getBoundingClientRect();
+  const p=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));
+  fill.style.height=(p*(r.height-20))+'px';
+};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* Révélations */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+$$('.rv,.road,.shift-row').forEach(el=>io.observe(el));
+$$('.shift-row').forEach((el,i)=>el.querySelector('.arrow').style.transitionDelay=(.15*i+.2)+'s');
+
+/* Compte à rebours : 27/12/2026 15 h, heure de Libreville (UTC+1) */
+const target=Date.parse('2026-12-27T15:00:00+01:00');
+const pad=n=>String(n).padStart(2,'0');
+const tick=()=>{
+  let s=Math.max(0,Math.floor((target-Date.now())/1000));
+  $('#cd-d').textContent=pad(Math.floor(s/86400));s%=86400;
+  $('#cd-h').textContent=pad(Math.floor(s/3600));s%=3600;
+  $('#cd-m').textContent=pad(Math.floor(s/60));
+  $('#cd-s').textContent=pad(s%60);
+};
+tick();setInterval(tick,1000);
+
+/* Fenêtre d'inscription */
+const dlg=$('#reg');
+let cur='choose';
+const titles={choose:['Choisissez votre inscription','Choose your registration'],invites:['Invités et entreprises','Guests and companies'],public:['Public','Public'],presse:['Presse','Press']};
+const kick={choose:['Inscription','Registration'],invites:['Inscription · clôture le 21 décembre','Registration · closes 21 December'],public:['Inscription · clôture le 24 décembre','Registration · closes 24 December'],presse:['Accréditation · clôture le 24 décembre','Accreditation · closes 24 December']};
+function setTitle(){const k=lang==='en'?1:0;$('#reg-title').textContent=titles[cur][k];$('#reg-k').textContent=kick[cur][k];$('#reg-close').setAttribute('aria-label',k?'Close':'Fermer');$('#reg-back').setAttribute('aria-label',k?'Back':'Retour')}
+const showPanel=name=>{
+  cur=name;
+  $('#p-choose').hidden=name!=='choose';
+  ['invites','public','presse'].forEach(n=>$('#p-'+n).hidden=n!==name);
+  $('#reg-back').hidden=name==='choose';
+  setTitle();$('#reg-body').scrollTop=0;
+};
+const openReg=name=>{
+  showPanel(name||'choose');
+  if(!dlg.open){dlg.showModal();document.body.classList.add('dlg-open')}
+};
+dlg.addEventListener('close',()=>document.body.classList.remove('dlg-open'));
+$('#reg-close').addEventListener('click',()=>dlg.close());
+$('#reg-back').addEventListener('click',()=>showPanel('choose'));
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+$$('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();toggleMenu(false);openReg(a.dataset.go)}));
+$$('[data-pick]').forEach(b=>b.addEventListener('click',()=>showPanel(b.dataset.pick)));
+
+/* Carte « Inscrivez-vous » : une seule fois par visite */
+const nudge=$('#nudge');
+let nudged=false;try{nudged=sessionStorage.getItem('ff-nudge')==='1'}catch(e){}
+const showNudge=()=>{
+  if(nudged||dlg.open||document.body.classList.contains('intro-on'))return;
+  nudged=true;try{sessionStorage.setItem('ff-nudge','1')}catch(e){}
+  nudge.hidden=false;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{nudge.classList.add('show');document.body.classList.add('nudge-on')}));
+};
+const hideNudge=()=>{nudge.classList.remove('show');document.body.classList.remove('nudge-on');setTimeout(()=>nudge.hidden=true,700)};
+nudge.addEventListener('click',e=>{if(e.target.closest('button'))hideNudge()});
+$$('[data-go]').forEach(a=>a.addEventListener('click',()=>{nudged=true}));
+setTimeout(showNudge,25000);
+addEventListener('scroll',()=>{if(!nudged&&scrollY>(document.documentElement.scrollHeight-innerHeight)*.42)showNudge()},{passive:true});
+
+/* Accompagnants */
+let compN=0;
+const addComp=()=>{
+  compN++;
+  const row=document.createElement('div');row.className='comp-row';
+  const en=lang==='en';
+  row.innerHTML=`<input id="comp-n-${compN}" placeholder="${en?'Full name':'Nom et prénom'}" aria-label="${en?'Full name':'Nom et prénom'}"><input id="comp-f-${compN}" placeholder="${en?'Position':'Fonction'}" aria-label="${en?'Position':'Fonction'}"><button type="button" class="icon-btn" aria-label="${en?'Remove':'Retirer'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`;
+  row.querySelector('button').addEventListener('click',()=>row.remove());
+  $('#comp').appendChild(row);row.querySelector('input').focus();
+};
+$('#add-comp').addEventListener('click',addComp);
+
+/* Motif : compteur de caractères */
+const motif=$('#p-motif');
+motif.addEventListener('input',()=>$('#p-motif-n').textContent=motif.value.length+' / 180');
+
+/* Carte de presse */
+$('#m-carte').addEventListener('change',e=>{
+  const f=e.target.files[0];const n=$('#m-carte-n');
+  if(f){n.removeAttribute('data-en');delete n.dataset.fr;n.innerHTML='';const b=document.createElement('b');b.textContent=f.name;n.append(b,' · '+Math.round(f.size/1024)+' Ko')}
+});
+
+/* Validation et envoi (simulé) */
+const telOk=v=>v.replace(/[^\d]/g,'').length>=8;
+$$('form.reg').forEach(form=>{
+  const check=el=>{
+    const field=el.closest('.field')||el.closest('.consent');if(!field)return true;
+    let ok=el.checkValidity();
+    if(el.type==='tel'&&ok)ok=telOk(el.value);
+    if(el.type==='radio'){ok=!!form.querySelector(`input[name="${el.name}"]:checked`)}
+    field.classList.toggle('bad',!ok);return ok;
+  };
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    let first=null;
+    form.querySelectorAll('[required]').forEach(el=>{if(!check(el)&&!first)first=el});
+    if(first){first.focus();first.closest('.field,.consent')?.scrollIntoView({behavior:'smooth',block:'center'});return}
+    form.classList.add('sent');
+    const d=form.querySelector('.done');d.classList.add('show');
+    $('#reg-body').scrollTo({top:0,behavior:'smooth'});
+  });
+  form.addEventListener('input',e=>{const f=e.target.closest('.bad');if(f)check(e.target)});
+  form.addEventListener('change',e=>{const f=e.target.closest('.bad');if(f)check(e.target)});
+  form.querySelector('.again').addEventListener('click',()=>{
+    form.reset();form.classList.remove('sent');form.querySelector('.done').classList.remove('show');
+    if(form.id==='f-invites')$('#comp').innerHTML='';
+    if(form.id==='f-public')$('#p-motif-n').textContent='0 / 180';
+  });
+});
+
+/* Cadre photo J'y serai ! / J'y étais ! : la photo passe sous le cadre officiel */
+const cv=$('#frame'),cx=cv.getContext('2d');
+const FRM={
+  serai:{sq:$('#fr-serai-sq'),vt:$('#fr-serai-vt'),win:{sq:[112,270,856,550],vt:[116,322,848,1189]}},
+  etais:{sq:$('#fr-etais-sq'),vt:$('#fr-etais-vt'),win:{sq:[112,270,856,550],vt:[112,318,856,1197]}}
+};
+const demo=$('#fr-demo');
+let photo=null,zoom=1,ox=0,oy=0,vertical=false,model='serai';
+function rr(x,y,w,h,r){cx.beginPath();cx.moveTo(x+r,y);cx.arcTo(x+w,y,x+w,y+h,r);cx.arcTo(x+w,y+h,x,y+h,r);cx.arcTo(x,y+h,x,y,r);cx.arcTo(x,y,x+w,y,r);cx.closePath()}
+function drawFrame(){
+  const W=1080,H=vertical?1920:1080;
+  if(cv.height!==H)cv.height=H;
+  const f=FRM[model],fr=vertical?f.vt:f.sq,[wx,wy,ww,wh]=vertical?f.win.vt:f.win.sq;
+  cx.clearRect(0,0,W,H);
+  cx.fillStyle=model==='serai'?'#0B3A93':'#0B5A35';cx.fillRect(0,0,W,H);
+  const src=photo||(demo.complete&&demo.naturalWidth?demo:null);
+  const P=8,x0=wx-P,y0=wy-P,w0=ww+2*P,h0=wh+2*P;
+  if(src){
+    const z=photo?zoom:1;
+    const s=Math.max(w0/src.width,h0/src.height)*z;
+    const w=src.width*s,h=src.height*s;
+    const maxX=(w-w0)/2,maxY=(h-h0)/2;
+    if(photo){ox=Math.max(-maxX,Math.min(maxX,ox));oy=Math.max(-maxY,Math.min(maxY,oy))}
+    const dx=photo?ox:0,dy=photo?oy:(vertical?0:Math.min(maxY,h0*.12));
+    cx.save();cx.beginPath();cx.rect(x0,y0,w0,h0);cx.clip();
+    cx.drawImage(src,x0+(w0-w)/2+dx,y0+(h0-h)/2+dy,w,h);cx.restore();
+  }
+  if(fr.complete&&fr.naturalWidth)cx.drawImage(fr,0,0,W,H);
+  if(!photo){
+    const t=lang==='en'?'Example':'Exemple';
+    cx.font='600 30px Figtree, sans-serif';
+    const tw=cx.measureText(t).width;
+    rr(wx+ww-tw-64,wy+24,tw+40,52,26);cx.fillStyle='rgba(12,28,74,.78)';cx.fill();
+    cx.fillStyle='#fff';cx.fillText(t,wx+ww-tw-44,wy+60);
+  }
+}
+Object.values(FRM).forEach(m=>[m.sq,m.vt].forEach(i=>i.addEventListener('load',drawFrame)));
+demo.addEventListener('load',drawFrame);
+(document.fonts?document.fonts.ready:Promise.resolve()).then(drawFrame);
+const tipMsg=()=>lang==='en'?'Tip: download “I was there!” now too, and post it after the forum.':'Astuce : téléchargez aussi « J’y étais ! » dès maintenant, et publiez-le après le forum.';
+const syncBtns=()=>{['#dl','#share'].forEach(s=>$(s).disabled=!photo);$('#fmsg').textContent=model==='etais'?tipMsg():''};
+const setModel=m=>{model=m;$('#mdl-serai').setAttribute('aria-pressed',m==='serai');$('#mdl-etais').setAttribute('aria-pressed',m==='etais');syncBtns();drawFrame()};
+$('#mdl-serai').addEventListener('click',()=>setModel('serai'));
+$('#mdl-etais').addEventListener('click',()=>setModel('etais'));
+const setFmt=v=>{vertical=v;$('#fmt-sq').setAttribute('aria-pressed',!v);$('#fmt-vt').setAttribute('aria-pressed',v);ox=oy=0;drawFrame()};
+$('#fmt-sq').addEventListener('click',()=>setFmt(false));
+$('#fmt-vt').addEventListener('click',()=>setFmt(true));
+$('#photo').addEventListener('change',e=>{
+  const f=e.target.files[0];if(!f)return;
+  const img=new Image();
+  img.onload=()=>{photo=img;zoom=1;ox=oy=0;$('#zoom').value=1;$('#zoom').disabled=false;syncBtns();drawFrame()};
+  img.src=URL.createObjectURL(f);
+});
+$('#zoom').addEventListener('input',e=>{zoom=+e.target.value;drawFrame()});
+let drag=null;
+cv.addEventListener('pointerdown',e=>{if(!photo)return;drag={x:e.clientX,y:e.clientY};cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(!drag)return;const k=cv.width/cv.getBoundingClientRect().width;ox+=(e.clientX-drag.x)*k;oy+=(e.clientY-drag.y)*k;drag={x:e.clientX,y:e.clientY};drawFrame()});
+cv.addEventListener('pointerup',()=>drag=null);cv.addEventListener('pointercancel',()=>drag=null);
+const msg=t=>$('#fmsg').textContent=t;
+$('#dl').addEventListener('click',()=>{
+  try{
+    cv.toBlob(b=>{
+      const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=(model==='serai'?'jyserai':'jyetais')+'-forum-franceville'+(vertical?'-story':'')+'.png';
+      document.body.appendChild(a);a.click();a.remove();
+      msg(lang==='en'?'If nothing downloads, the preview blocks it: it will work on the live site.':'Si rien ne se télécharge, l’aperçu le bloque : cela fonctionnera sur le site en ligne.');
+    },'image/png');
+  }catch(e){msg(lang==='en'?'Download will be available on the live site.':'Le téléchargement sera disponible sur le site en ligne.')}
+});
+$('#share').addEventListener('click',()=>{
+  cv.toBlob(async b=>{
+    const file=new File([b],'jyserai-forum-franceville.png',{type:'image/png'});
+    try{
+      if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'Forum de Franceville',text:'forumdefranceville.com'})}
+      else msg(lang==='en'?'Sharing opens WhatsApp, Facebook… on a phone, on the live site.':'Le partage ouvrira WhatsApp, Facebook… sur téléphone, depuis le site en ligne.');
+    }catch(e){msg(lang==='en'?'Sharing will be available on the live site.':'Le partage sera disponible sur le site en ligne.')}
+  },'image/png');
+});
+
+$$('.soc').forEach(a=>a.addEventListener('click',()=>{
+  if(photo){$('#dl').click();msg(lang==='en'?'Your photo is downloaded: add it to your post.':'Votre photo est téléchargée : ajoutez-la à votre publication.')}
+  else msg(lang==='en'?'Tip: choose your photo first, it will be downloaded to add to your post.':'Astuce : choisissez d’abord votre photo, elle sera téléchargée pour l’ajouter à votre publication.');
+}));
+
+/* Langue mémorisée */
+try{if(localStorage.getItem('ff-lang')==='en')setLang('en')}catch(e){}
+drawFrame();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
