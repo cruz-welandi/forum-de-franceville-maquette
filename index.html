@@ -525,6 +525,28 @@ footer .cta-final{font-family:var(--display);font-size:clamp(26px,2.6vw,34px);co
 @keyframes in{to{opacity:1;transform:none}}
 .st1{animation-delay:.1s!important}.hero .patronage.st1{animation-delay:0s!important}.st2{animation-delay:.2s!important}.st3{animation-delay:.32s!important}.st4{animation-delay:.44s!important}.st5{animation-delay:.56s!important}.st6{animation-delay:.68s!important}
 .progress{position:fixed;top:0;left:0;height:3px;background:var(--gold);z-index:70;width:0}
+/* Mobile : moins de bleu (mode clair seulement, le mode sombre reste inchangé) */
+@media(max-width:700px){
+  .vision{background:light-dark(#F8F5EE,var(--night));color:light-dark(#0E1B3D,#E6EBF7)}
+  .vision h2,.vision h3,.vision strong{color:light-dark(#13296B,#fff)}
+  .vision .kicker{color:light-dark(#8A672A,#E2C489)}
+  .vision .intro,.vision p{color:light-dark(#4E5A77,#C4CCE4)}
+  .vision .road .track{background:light-dark(rgba(19,41,107,.15),rgba(255,255,255,.15))}
+  .vision .road li::before{background:light-dark(#F8F5EE,#0C1C4A)}
+  .vision .road li.now::before{background:var(--gold)}
+  .vision .road .y{color:light-dark(#8A672A,#E2C489)}
+  .vision .road .t{color:light-dark(#4E5A77,#C4CCE4)}
+  .vision .shift,.vision .shift-row{border-color:light-dark(rgba(19,41,107,.14),rgba(255,255,255,.14))}
+  .vision .shift-row .from{color:light-dark(#6B7695,#9DA9CC)}
+  .vision .shift-row .to{color:light-dark(#13296B,#fff)}
+  .vision .shift-row .mean{color:light-dark(#4E5A77,#C4CCE4)}
+  .vision .fl img{filter:drop-shadow(0 12px 16px rgba(12,28,74,.25))}
+  .sp .ph{aspect-ratio:16/9;background:light-dark(#EEF1F8,#0C1C4A)}
+  .sp .ph::before{background:radial-gradient(80% 60% at 50% 30%,light-dark(rgba(58,117,196,.12),rgba(58,117,196,.35)),transparent 70%)}
+  .sp .ini{font-size:60px;color:light-dark(#13296B,#E2C489)}
+  .sp .ph small{color:light-dark(#6B7695,#9FAACB)}
+  .sp .flag{color:light-dark(#13296B,#DCE2F2);background:light-dark(#fff,rgba(255,255,255,.08));border-color:light-dark(rgba(19,41,107,.14),rgba(255,255,255,.14))}
+}
 .snd{position:fixed;right:18px;bottom:58px;z-index:41;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 18px 0 14px;border-radius:99px;border:1px solid rgba(201,162,94,.55);background:#0C1C4A;color:#fff;font:600 14.5px Figtree,sans-serif;cursor:pointer;box-shadow:0 14px 30px -12px rgba(7,17,49,.7);transition:transform .3s var(--ease),opacity .3s}
 .snd:hover{transform:translateY(-2px)}
 .snd:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
